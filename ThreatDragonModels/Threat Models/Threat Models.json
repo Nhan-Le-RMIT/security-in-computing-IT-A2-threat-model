@@ -390,7 +390,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "HTTP POST /api/account/history/",
+              "name": "HTTPs POST /api/account/history/",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -406,7 +406,7 @@
               ]
             },
             "labels": [
-              "HTTP POST /api/account/history/"
+              "HTTPs POST /api/account/history/"
             ],
             "id": "a947e44b-c27e-45a1-b98e-7e3a7dbbfef7",
             "source": {
