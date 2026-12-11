@@ -24,11 +24,11 @@
         "cells": [
           {
             "position": {
-              "x": 340,
-              "y": 160
+              "x": 410,
+              "y": 159.9999999999996
             },
             "size": {
-              "width": 600,
+              "width": 560,
               "height": 220
             },
             "attrs": {
@@ -38,8 +38,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "fcb667b0-a9b9-44b5-b4ab-40dff515de5f",
             "zIndex": -1,
+            "id": "fcb667b0-a9b9-44b5-b4ab-40dff515de5f",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "Trust Boundary",
@@ -77,6 +77,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 1,
             "ports": {
               "groups": {
                 "top": {
@@ -160,7 +161,6 @@
               ]
             },
             "id": "e0ee0ad8-e1a7-4427-94df-80c8e8a542e2",
-            "zIndex": 1,
             "data": {
               "type": "tm.Actor",
               "name": "Banking customer",
@@ -176,7 +176,7 @@
           },
           {
             "position": {
-              "x": 410,
+              "x": 430,
               "y": 240
             },
             "size": {
@@ -195,6 +195,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 2,
             "ports": {
               "groups": {
                 "top": {
@@ -278,7 +279,6 @@
               ]
             },
             "id": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
-            "zIndex": 2,
             "data": {
               "type": "tm.Process",
               "name": "Banking API",
@@ -365,7 +365,7 @@
             },
             "vertices": [
               {
-                "x": 270,
+                "x": 290,
                 "y": 240
               }
             ]
@@ -419,7 +419,7 @@
             },
             "vertices": [
               {
-                "x": 260,
+                "x": 280,
                 "y": 300
               }
             ]
@@ -471,7 +471,7 @@
             },
             "vertices": [
               {
-                "x": 620,
+                "x": 670,
                 "y": 240
               }
             ]
@@ -523,14 +523,14 @@
             },
             "vertices": [
               {
-                "x": 610,
-                "y": 290
+                "x": 660,
+                "y": 300
               }
             ]
           },
           {
             "position": {
-              "x": 770,
+              "x": 830,
               "y": 240
             },
             "size": {
@@ -552,6 +552,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 11,
             "ports": {
               "groups": {
                 "top": {
@@ -635,7 +636,6 @@
               ]
             },
             "id": "683969aa-51eb-4567-b0f2-346b7c521b92",
-            "zIndex": 11,
             "data": {
               "type": "tm.Store",
               "name": "SQL Database",
