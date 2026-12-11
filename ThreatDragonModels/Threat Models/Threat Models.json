@@ -21,11 +21,642 @@
         "placeholder": "New STRIDE diagram description",
         "thumbnail": "./public/content/images/thumbnail.stride.jpg",
         "version": "2.6.2",
-        "cells": []
+        "cells": [
+          {
+            "position": {
+              "x": 340,
+              "y": 160
+            },
+            "size": {
+              "width": 600,
+              "height": 220
+            },
+            "attrs": {
+              "label": {
+                "text": "Trust Boundary"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "fcb667b0-a9b9-44b5-b4ab-40dff515de5f",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Trust Boundary",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [
+                "75875ad0-acfa-435e-aef0-b0abd6927be3",
+                "a947e44b-c27e-45a1-b98e-7e3a7dbbfef7"
+              ],
+              "containedElements": [
+                "315d5262-e1d2-49b3-b01c-e2538c538a8e",
+                "683969aa-51eb-4567-b0f2-346b7c521b92"
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 12.5,
+              "y": 240
+            },
+            "size": {
+              "width": 130,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Banking customer"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "c852f4fa-015d-4a9d-9126-0f3f3878c8a7"
+                },
+                {
+                  "group": "right",
+                  "id": "cb730194-4b91-42c8-9754-71043b5155bb"
+                },
+                {
+                  "group": "bottom",
+                  "id": "c52151cf-fdf2-4402-b7b4-69b993b72973"
+                },
+                {
+                  "group": "left",
+                  "id": "abc49f0f-b3c8-454c-916d-24a0e683d4a8"
+                }
+              ]
+            },
+            "id": "e0ee0ad8-e1a7-4427-94df-80c8e8a542e2",
+            "zIndex": 1,
+            "data": {
+              "type": "tm.Actor",
+              "name": "Banking customer",
+              "description": "",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            },
+            "children": []
+          },
+          {
+            "position": {
+              "x": 410,
+              "y": 240
+            },
+            "size": {
+              "width": 80,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Banking API"
+              },
+              "body": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "4f250b49-4104-4537-ae71-01abd9574ae0"
+                },
+                {
+                  "group": "right",
+                  "id": "ee584432-78fc-4b0a-b255-cb5c99de8427"
+                },
+                {
+                  "group": "bottom",
+                  "id": "f0c87e03-d028-4287-9836-66c72d4bb643"
+                },
+                {
+                  "group": "left",
+                  "id": "2f6272e5-2504-494c-9ba5-80f3b73654ba"
+                }
+              ]
+            },
+            "id": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
+            "zIndex": 2,
+            "data": {
+              "type": "tm.Process",
+              "name": "Banking API",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": true,
+              "privilegeLevel": "",
+              "threats": [
+                {
+                  "id": "ac60b24c-9e79-42ec-b56f-059eea6a7924",
+                  "title": "SQL Injection via Unsafe User Input",
+                  "status": "Open",
+                  "severity": "Critical",
+                  "type": "Tampering",
+                  "description": "An attacker sends malicious input that can manipulate the intended SQL query in the code space. The attacker manipulates the account_id or search filter parameter sent to the Banking API.",
+                  "mitigation": "Layer 1 - Transport Layer Protection: Deploy a Web Application Firewall to detect and block common SQLi input such as ' OR 1=1, UNION SELECT.\n\nLayer 2 - Input Validation (Python): Implement string validation (encode special characters, etc.) to reject malicious payloads early.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 6,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 9,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "HTTP 200 OK",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": [
+                "fcb667b0-a9b9-44b5-b4ab-40dff515de5f"
+              ]
+            },
+            "labels": [
+              "HTTP 200 OK"
+            ],
+            "id": "75875ad0-acfa-435e-aef0-b0abd6927be3",
+            "source": {
+              "cell": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
+              "port": "2f6272e5-2504-494c-9ba5-80f3b73654ba"
+            },
+            "target": {
+              "cell": "e0ee0ad8-e1a7-4427-94df-80c8e8a542e2",
+              "port": "cb730194-4b91-42c8-9754-71043b5155bb"
+            },
+            "vertices": [
+              {
+                "x": 270,
+                "y": 240
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "HTTP POST /api/account/history/",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": [
+                "fcb667b0-a9b9-44b5-b4ab-40dff515de5f"
+              ]
+            },
+            "labels": [
+              "HTTP POST /api/account/history/"
+            ],
+            "id": "a947e44b-c27e-45a1-b98e-7e3a7dbbfef7",
+            "source": {
+              "cell": "e0ee0ad8-e1a7-4427-94df-80c8e8a542e2",
+              "port": "cb730194-4b91-42c8-9754-71043b5155bb"
+            },
+            "target": {
+              "cell": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
+              "port": "2f6272e5-2504-494c-9ba5-80f3b73654ba"
+            },
+            "vertices": [
+              {
+                "x": 260,
+                "y": 300
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Account Balance & History",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Account Balance & History"
+            ],
+            "id": "b4e79f47-7ba7-45c2-8cf8-55110414f47f",
+            "source": {
+              "cell": "683969aa-51eb-4567-b0f2-346b7c521b92",
+              "port": "c22e8d16-2c49-4af0-9827-8b38417e47ec"
+            },
+            "target": {
+              "cell": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
+              "port": "ee584432-78fc-4b0a-b255-cb5c99de8427"
+            },
+            "vertices": [
+              {
+                "x": 620,
+                "y": 240
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "SQL Query",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "SQL Query"
+            ],
+            "id": "8818e889-66d5-4786-aec2-385397a40d76",
+            "source": {
+              "cell": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
+              "port": "ee584432-78fc-4b0a-b255-cb5c99de8427"
+            },
+            "target": {
+              "cell": "683969aa-51eb-4567-b0f2-346b7c521b92",
+              "port": "c22e8d16-2c49-4af0-9827-8b38417e47ec"
+            },
+            "vertices": [
+              {
+                "x": 610,
+                "y": 290
+              }
+            ]
+          },
+          {
+            "position": {
+              "x": 770,
+              "y": 240
+            },
+            "size": {
+              "width": 120,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "SQL Database"
+              },
+              "topLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "168f1bf4-4214-4422-8787-3de3d0005bf8"
+                },
+                {
+                  "group": "right",
+                  "id": "e3f9b055-1431-4dd9-a259-c795222eecb2"
+                },
+                {
+                  "group": "bottom",
+                  "id": "5682dce2-c478-4d63-895f-2ff4e9d21ce1"
+                },
+                {
+                  "group": "left",
+                  "id": "c22e8d16-2c49-4af0-9827-8b38417e47ec"
+                }
+              ]
+            },
+            "id": "683969aa-51eb-4567-b0f2-346b7c521b92",
+            "zIndex": 11,
+            "data": {
+              "type": "tm.Store",
+              "name": "SQL Database",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isALog": false,
+              "isEncrypted": false,
+              "isSigned": false,
+              "storesCredentials": true,
+              "storesInventory": false,
+              "threats": []
+            }
+          }
+        ]
       }
     ],
     "diagramTop": 1,
     "reviewer": "",
-    "threatTop": 0
+    "threatTop": 8
   }
 }
