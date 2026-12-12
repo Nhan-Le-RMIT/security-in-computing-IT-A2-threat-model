@@ -2136,37 +2136,59 @@
         "version": "2.6.2",
         "cells": [
           {
-            "position": {
-              "x": 410,
-              "y": 160.00000000000097
-            },
-            "size": {
-              "width": 560,
-              "height": 260
-            },
-            "attrs": {
-              "label": {
-                "text": "Trust Boundary"
-              }
-            },
-            "visible": true,
-            "shape": "trust-boundary-box",
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
             "zIndex": -1,
-            "id": "50c62102-bc93-4b89-86de-1d962897c4d5",
+            "connector": "smooth",
             "data": {
-              "type": "tm.BoundaryBox",
+              "type": "tm.Boundary",
               "name": "Trust Boundary",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
-              "crossingFlows": [
-                "160742fd-5ef9-4ebb-8b91-cc814c8bbf0e",
-                "ff0ae0e4-002f-4198-a319-1a87fc69d0a7"
-              ],
-              "containedElements": [
-                "82cbb811-df8d-49de-b4c2-db52370b5b14",
-                "2f87ab55-9429-4a7b-9be5-f0efcd580bea"
-              ]
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "Trust Boundary"
+            ],
+            "id": "062f3537-12a6-4f0c-acb6-904c50deecb7",
+            "source": {
+              "x": 600,
+              "y": 200
+            },
+            "target": {
+              "x": 580,
+              "y": 390
+            }
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": -1,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "Trust Boundary",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "Trust Boundary"
+            ],
+            "id": "722158ce-7085-424e-8918-eadd64bf1eec",
+            "source": {
+              "x": 390,
+              "y": 200
+            },
+            "target": {
+              "x": 360,
+              "y": 390
             }
           },
           {
@@ -2179,6 +2201,9 @@
               "height": 60
             },
             "attrs": {
+              "text": {
+                "text": "User"
+              },
               "body": {
                 "stroke": "#333333",
                 "strokeWidth": 1.5,
@@ -2273,7 +2298,7 @@
             "id": "83eed4cc-8d1f-4a5d-950b-0f823e428f52",
             "data": {
               "type": "tm.Actor",
-              "name": "Actor",
+              "name": "User",
               "description": "",
               "isTrustBoundary": false,
               "outOfScope": false,
@@ -2281,6 +2306,13 @@
               "hasOpenThreats": false,
               "providesAuthentication": false,
               "threats": []
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
@@ -2552,9 +2584,7 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": [
-                "50c62102-bc93-4b89-86de-1d962897c4d5"
-              ]
+              "trustBoundaryIds": []
             },
             "labels": [
               "Data Flow"
@@ -2606,9 +2636,7 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": [
-                "50c62102-bc93-4b89-86de-1d962897c4d5"
-              ]
+              "trustBoundaryIds": []
             },
             "labels": [
               "Data Flow"
