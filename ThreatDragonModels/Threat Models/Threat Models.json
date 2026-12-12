@@ -90,7 +90,7 @@
             },
             "attrs": {
               "text": {
-                "text": "Banking customer"
+                "text": "User"
               },
               "body": {
                 "stroke": "#333333",
@@ -186,7 +186,7 @@
             "id": "e0ee0ad8-e1a7-4427-94df-80c8e8a542e2",
             "data": {
               "type": "tm.Actor",
-              "name": "Banking customer",
+              "name": "User",
               "description": "",
               "isTrustBoundary": false,
               "outOfScope": false,
@@ -195,7 +195,16 @@
               "providesAuthentication": false,
               "threats": []
             },
-            "children": []
+            "children": [],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
+            }
           },
           {
             "position": {
