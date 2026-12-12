@@ -1280,6 +1280,62 @@
         "version": "2.6.2",
         "cells": [
           {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": -1,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "Trust Boundary",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "Trust Boundary"
+            ],
+            "id": "f4e0aa8b-a020-4de7-b9cc-05e2eb93200b",
+            "source": {
+              "x": 400,
+              "y": 190
+            },
+            "target": {
+              "x": 360,
+              "y": 400
+            }
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": -1,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "Trust Boundary",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "Trust Boundary"
+            ],
+            "id": "8510693d-fcbe-42c2-a129-c2c9c5ec14c1",
+            "source": {
+              "x": 610,
+              "y": 190
+            },
+            "target": {
+              "x": 560,
+              "y": 400
+            }
+          },
+          {
             "position": {
               "x": 10,
               "y": 270
@@ -2010,7 +2066,12 @@
               "cell": "85712e98-7b1a-4370-8793-dfe7ce7fa305",
               "port": "c5eb8dd1-1473-4733-b85b-8e0bf2c383a0"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": 50,
+                "y": 490
+              }
+            ]
           },
           {
             "shape": "flow",
@@ -2057,7 +2118,12 @@
               "cell": "673e8d10-a9a3-48a7-99b6-69baf9238ff8",
               "port": "a39251c0-cd32-4589-9221-3d142402f418"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": 176,
+                "y": 400
+              }
+            ]
           }
         ]
       },
