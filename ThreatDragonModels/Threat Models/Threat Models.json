@@ -43,41 +43,12 @@
             "id": "51ad2e81-3a7f-403c-8858-dc01fa06dfd4",
             "source": {
               "x": 430,
-              "y": 190
-            },
-            "target": {
-              "x": 420,
-              "y": 340
-            }
-          },
-          {
-            "shape": "trust-boundary-curve",
-            "width": 200,
-            "height": 100,
-            "zIndex": -1,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Boundary",
-              "name": "TB2",
-              "description": "",
-              "isTrustBoundary": true,
-              "hasOpenThreats": false,
-              "crossingFlows": [],
-              "containedElements": []
-            },
-            "labels": [
-              "TB2"
-            ],
-            "id": "06eccb48-1e90-4751-a385-8142f7e2b827",
-            "source": {
-              "x": 550,
               "y": 200
             },
             "target": {
-              "x": 540,
+              "x": 410,
               "y": 340
-            },
-            "vertices": []
+            }
           },
           {
             "position": {
@@ -670,6 +641,35 @@
               "storesInventory": false,
               "threats": []
             }
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": 12,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "TB2",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "TB2"
+            ],
+            "id": "06eccb48-1e90-4751-a385-8142f7e2b827",
+            "source": {
+              "x": 570,
+              "y": 200
+            },
+            "target": {
+              "x": 550,
+              "y": 340
+            },
+            "vertices": []
           }
         ]
       },
