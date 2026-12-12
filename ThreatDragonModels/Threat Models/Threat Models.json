@@ -195,16 +195,7 @@
               "providesAuthentication": false,
               "threats": []
             },
-            "children": [],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
-            }
+            "children": []
           },
           {
             "position": {
@@ -558,7 +549,7 @@
           },
           {
             "position": {
-              "x": 830,
+              "x": 850,
               "y": 240
             },
             "size": {
