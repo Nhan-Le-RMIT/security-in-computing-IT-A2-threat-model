@@ -1657,8 +1657,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "50c62102-bc93-4b89-86de-1d962897c4d5",
             "zIndex": -1,
+            "id": "50c62102-bc93-4b89-86de-1d962897c4d5",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "Trust Boundary",
@@ -1693,6 +1693,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 1,
             "ports": {
               "groups": {
                 "top": {
@@ -1776,7 +1777,6 @@
               ]
             },
             "id": "83eed4cc-8d1f-4a5d-950b-0f823e428f52",
-            "zIndex": 1,
             "data": {
               "type": "tm.Actor",
               "name": "Actor",
@@ -1807,6 +1807,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 2,
             "ports": {
               "groups": {
                 "top": {
@@ -1890,7 +1891,6 @@
               ]
             },
             "id": "82cbb811-df8d-49de-b4c2-db52370b5b14",
-            "zIndex": 2,
             "data": {
               "type": "tm.Process",
               "name": "Process",
@@ -1927,6 +1927,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 3,
             "ports": {
               "groups": {
                 "top": {
@@ -2010,7 +2011,6 @@
               ]
             },
             "id": "2f87ab55-9429-4a7b-9be5-f0efcd580bea",
-            "zIndex": 3,
             "data": {
               "type": "tm.Store",
               "name": "Store",
