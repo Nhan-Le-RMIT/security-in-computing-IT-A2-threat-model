@@ -663,37 +663,59 @@
         "version": "2.6.2",
         "cells": [
           {
-            "position": {
-              "x": 394,
-              "y": 155
-            },
-            "size": {
-              "width": 580,
-              "height": 250
-            },
-            "attrs": {
-              "label": {
-                "text": "Trust Boundary"
-              }
-            },
-            "visible": true,
-            "shape": "trust-boundary-box",
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
             "zIndex": -1,
-            "id": "62fbffad-f346-4b8d-b508-0b316afc706c",
+            "connector": "smooth",
             "data": {
-              "type": "tm.BoundaryBox",
-              "name": "Trust Boundary",
+              "type": "tm.Boundary",
+              "name": "TB1",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
-              "crossingFlows": [
-                "faf69fec-f26d-4675-aa7c-ef65793807f3",
-                "569bba31-38ca-4ae0-b6e7-0fd71b63242f"
-              ],
-              "containedElements": [
-                "2bf26ac8-486c-4dda-bd55-ea41a18f1a8e",
-                "c265ff69-1e84-4909-acc6-37f922ef3ed7"
-              ]
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "TB1"
+            ],
+            "id": "824610c9-91f3-4d1b-9787-d51b57a3c6bb",
+            "source": {
+              "x": 420,
+              "y": 190
+            },
+            "target": {
+              "x": 380,
+              "y": 380
+            }
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": -1,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "TB2",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "TB2"
+            ],
+            "id": "20dbaa3f-9580-4494-8b03-5f5ab1ce773b",
+            "source": {
+              "x": 560,
+              "y": 190
+            },
+            "target": {
+              "x": 520,
+              "y": 380
             }
           },
           {
@@ -707,7 +729,7 @@
             },
             "attrs": {
               "text": {
-                "text": "Banking Customer"
+                "text": "User"
               },
               "body": {
                 "stroke": "#333333",
@@ -803,7 +825,7 @@
             "id": "59a951cc-37d0-4b43-bf55-1b5dfae2212e",
             "data": {
               "type": "tm.Actor",
-              "name": "Banking Customer",
+              "name": "User",
               "description": "",
               "isTrustBoundary": false,
               "outOfScope": false,
@@ -824,7 +846,7 @@
             },
             "attrs": {
               "text": {
-                "text": "Search API"
+                "text": "API"
               },
               "body": {
                 "stroke": "#333333",
@@ -920,7 +942,7 @@
             "id": "2bf26ac8-486c-4dda-bd55-ea41a18f1a8e",
             "data": {
               "type": "tm.Process",
-              "name": "Search API",
+              "name": "API",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -928,14 +950,14 @@
               "hasOpenThreats": false,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
-              "isWebApplication": false,
+              "isWebApplication": true,
               "privilegeLevel": "",
               "threats": []
             }
           },
           {
             "position": {
-              "x": 830,
+              "x": 850,
               "y": 250
             },
             "size": {
@@ -1088,9 +1110,7 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": [
-                "62fbffad-f346-4b8d-b508-0b316afc706c"
-              ]
+              "trustBoundaryIds": []
             },
             "labels": [
               "Search result"
@@ -1142,9 +1162,7 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": [
-                "62fbffad-f346-4b8d-b508-0b316afc706c"
-              ]
+              "trustBoundaryIds": []
             },
             "labels": [
               "HTTPS GET /search?query=<payload>"
