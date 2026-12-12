@@ -1273,7 +1273,7 @@
       },
       {
         "id": 2,
-        "title": "CSFR Threat Model",
+        "title": "CSRF Threat Model",
         "diagramType": "STRIDE",
         "placeholder": "New STRIDE diagram description",
         "thumbnail": "./public/content/images/thumbnail.stride.jpg",
