@@ -2143,7 +2143,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Boundary",
-              "name": "Trust Boundary",
+              "name": "TB1",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -2151,16 +2151,16 @@
               "containedElements": []
             },
             "labels": [
-              "Trust Boundary"
+              "TB1"
             ],
-            "id": "062f3537-12a6-4f0c-acb6-904c50deecb7",
+            "id": "722158ce-7085-424e-8918-eadd64bf1eec",
             "source": {
-              "x": 600,
-              "y": 200
+              "x": 410,
+              "y": 210
             },
             "target": {
-              "x": 580,
-              "y": 390
+              "x": 390,
+              "y": 380
             }
           },
           {
@@ -2171,7 +2171,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Boundary",
-              "name": "Trust Boundary",
+              "name": "TB2",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -2179,16 +2179,16 @@
               "containedElements": []
             },
             "labels": [
-              "Trust Boundary"
+              "TB2"
             ],
-            "id": "722158ce-7085-424e-8918-eadd64bf1eec",
+            "id": "062f3537-12a6-4f0c-acb6-904c50deecb7",
             "source": {
-              "x": 390,
-              "y": 200
+              "x": 580,
+              "y": 210
             },
             "target": {
-              "x": 360,
-              "y": 390
+              "x": 560,
+              "y": 380
             }
           },
           {
@@ -2306,13 +2306,6 @@
               "hasOpenThreats": false,
               "providesAuthentication": false,
               "threats": []
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
             }
           },
           {
@@ -2325,6 +2318,9 @@
               "height": 60
             },
             "attrs": {
+              "text": {
+                "text": "API"
+              },
               "body": {
                 "stroke": "#333333",
                 "strokeWidth": 1.5,
@@ -2419,7 +2415,7 @@
             "id": "82cbb811-df8d-49de-b4c2-db52370b5b14",
             "data": {
               "type": "tm.Process",
-              "name": "Process",
+              "name": "API",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -2442,6 +2438,9 @@
               "height": 60
             },
             "attrs": {
+              "text": {
+                "text": "File System"
+              },
               "topLine": {
                 "strokeWidth": 1.5,
                 "strokeDasharray": null
@@ -2539,7 +2538,7 @@
             "id": "2f87ab55-9429-4a7b-9be5-f0efcd580bea",
             "data": {
               "type": "tm.Store",
-              "name": "Store",
+              "name": "File System",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -2573,21 +2572,21 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
+              "name": "HTTPS POST /api/statement",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
               "isBidirectional": false,
-              "isEncrypted": false,
+              "isEncrypted": true,
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": []
             },
             "labels": [
-              "Data Flow"
+              "HTTPS POST /api/statement"
             ],
             "id": "160742fd-5ef9-4ebb-8b91-cc814c8bbf0e",
             "source": {
@@ -2625,21 +2624,21 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
+              "name": "HTTPS 200 OK",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
               "isBidirectional": false,
-              "isEncrypted": false,
+              "isEncrypted": true,
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": []
             },
             "labels": [
-              "Data Flow"
+              "HTTPS 200 OK"
             ],
             "id": "ff0ae0e4-002f-4198-a319-1a87fc69d0a7",
             "source": {
@@ -2677,21 +2676,21 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
+              "name": "OS command",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
               "isBidirectional": false,
-              "isEncrypted": false,
+              "isEncrypted": true,
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": []
             },
             "labels": [
-              "Data Flow"
+              "OS command"
             ],
             "id": "87d7c5f0-9d5a-4259-9b2b-fc2d0f4feabe",
             "source": {
@@ -2729,21 +2728,21 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
+              "name": "Generated PDF File",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
               "isBidirectional": false,
-              "isEncrypted": false,
+              "isEncrypted": true,
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": []
             },
             "labels": [
-              "Data Flow"
+              "Generated PDF File"
             ],
             "id": "43f2a9b6-36d6-4db8-9059-81d9a2b1cade",
             "source": {
