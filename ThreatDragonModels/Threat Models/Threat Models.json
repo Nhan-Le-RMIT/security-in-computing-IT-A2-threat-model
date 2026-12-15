@@ -486,7 +486,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "HTTPs POST /login",
+              "name": "HTTP POST /login",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -500,7 +500,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "HTTPs POST /login"
+              "HTTP POST /login"
             ],
             "id": "a947e44b-c27e-45a1-b98e-7e3a7dbbfef7",
             "source": {
