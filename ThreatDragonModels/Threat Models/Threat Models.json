@@ -179,7 +179,7 @@
             },
             "attrs": {
               "text": {
-                "text": "API"
+                "text": "Backend"
               },
               "body": {
                 "stroke": "red",
@@ -275,7 +275,7 @@
             "id": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
             "data": {
               "type": "tm.Process",
-              "name": "API",
+              "name": "Backend",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -309,58 +309,6 @@
                 "elevationOfPrivilege": 0
               }
             }
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "HTTPs POST /api/account/history/",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": true,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "HTTPs POST /api/account/history/"
-            ],
-            "id": "a947e44b-c27e-45a1-b98e-7e3a7dbbfef7",
-            "source": {
-              "cell": "e0ee0ad8-e1a7-4427-94df-80c8e8a542e2",
-              "port": "cb730194-4b91-42c8-9754-71043b5155bb"
-            },
-            "target": {
-              "cell": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
-              "port": "2f6272e5-2504-494c-9ba5-80f3b73654ba"
-            },
-            "vertices": [
-              {
-                "x": 280,
-                "y": 300
-              }
-            ]
           },
           {
             "shape": "flow",
@@ -519,6 +467,58 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "HTTPs POST /login",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "HTTPs POST /login"
+            ],
+            "id": "a947e44b-c27e-45a1-b98e-7e3a7dbbfef7",
+            "source": {
+              "cell": "e0ee0ad8-e1a7-4427-94df-80c8e8a542e2",
+              "port": "cb730194-4b91-42c8-9754-71043b5155bb"
+            },
+            "target": {
+              "cell": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
+              "port": "2f6272e5-2504-494c-9ba5-80f3b73654ba"
+            },
+            "vertices": [
+              {
+                "x": 280,
+                "y": 300
+              }
+            ]
+          },
+          {
             "position": {
               "x": 850,
               "y": 240
@@ -529,7 +529,7 @@
             },
             "attrs": {
               "text": {
-                "text": "SQL Database"
+                "text": "Credential Database"
               },
               "topLine": {
                 "strokeWidth": 1.5,
@@ -628,7 +628,7 @@
             "id": "683969aa-51eb-4567-b0f2-346b7c521b92",
             "data": {
               "type": "tm.Store",
-              "name": "SQL Database",
+              "name": "Credential Database",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
