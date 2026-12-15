@@ -2834,34 +2834,6 @@
           },
           {
             "position": {
-              "x": 140,
-              "y": 430
-            },
-            "size": {
-              "width": 128,
-              "height": 60
-            },
-            "attrs": {
-              "label": {
-                "text": "Trust Boundary"
-              }
-            },
-            "visible": true,
-            "shape": "trust-boundary-box",
-            "id": "df185798-3f2c-4381-b47f-7639b8d3caa1",
-            "zIndex": -1,
-            "data": {
-              "type": "tm.BoundaryBox",
-              "name": "Trust Boundary",
-              "description": "",
-              "isTrustBoundary": true,
-              "hasOpenThreats": false,
-              "crossingFlows": [],
-              "containedElements": []
-            }
-          },
-          {
-            "position": {
               "x": 10,
               "y": 270
             },
@@ -2881,6 +2853,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 1,
             "ports": {
               "groups": {
                 "top": {
@@ -2964,7 +2937,6 @@
               ]
             },
             "id": "3f329c8f-2397-427d-b103-08bf2eec890e",
-            "zIndex": 1,
             "data": {
               "type": "tm.Actor",
               "name": "User",
@@ -2998,6 +2970,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 2,
             "ports": {
               "groups": {
                 "top": {
@@ -3081,11 +3054,10 @@
               ]
             },
             "id": "a750e2ea-e8a5-499e-9514-3f5618f12080",
-            "zIndex": 2,
             "data": {
               "type": "tm.Process",
               "name": "Flask Web Application",
-              "description": "",
+              "description": "Port 5001",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -3095,6 +3067,13 @@
               "isWebApplication": false,
               "privilegeLevel": "",
               "threats": []
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
@@ -3121,6 +3100,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 3,
             "ports": {
               "groups": {
                 "top": {
@@ -3204,7 +3184,6 @@
               ]
             },
             "id": "448ef0f7-954b-4305-b99f-afba8fce32a1",
-            "zIndex": 3,
             "data": {
               "type": "tm.Store",
               "name": "SQLite Database",
