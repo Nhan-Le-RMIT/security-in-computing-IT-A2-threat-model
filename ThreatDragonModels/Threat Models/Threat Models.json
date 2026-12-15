@@ -2240,7 +2240,7 @@
             },
             "attrs": {
               "text": {
-                "text": "User"
+                "text": "User:5001"
               },
               "body": {
                 "stroke": "#333333",
@@ -2336,7 +2336,7 @@
             "id": "83eed4cc-8d1f-4a5d-950b-0f823e428f52",
             "data": {
               "type": "tm.Actor",
-              "name": "User",
+              "name": "User:5001",
               "description": "",
               "isTrustBoundary": false,
               "outOfScope": false,
@@ -2454,7 +2454,7 @@
             "data": {
               "type": "tm.Process",
               "name": "Flask Web Application",
-              "description": "",
+              "description": "Port 5001",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
