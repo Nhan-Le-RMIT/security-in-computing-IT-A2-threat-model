@@ -42,12 +42,12 @@
             ],
             "id": "51ad2e81-3a7f-403c-8858-dc01fa06dfd4",
             "source": {
-              "x": 430,
+              "x": 380,
               "y": 200
             },
             "target": {
-              "x": 410,
-              "y": 340
+              "x": 370,
+              "y": 350
             }
           },
           {
@@ -170,16 +170,16 @@
           },
           {
             "position": {
-              "x": 450,
-              "y": 240
+              "x": 410,
+              "y": 195
             },
             "size": {
-              "width": 60,
-              "height": 60
+              "width": 160,
+              "height": 150
             },
             "attrs": {
               "text": {
-                "text": "Backend"
+                "text": "Flask Web Application"
               },
               "body": {
                 "stroke": "red",
@@ -275,7 +275,7 @@
             "id": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
             "data": {
               "type": "tm.Process",
-              "name": "Backend",
+              "name": "Flask Web Application",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -357,7 +357,7 @@
             },
             "vertices": [
               {
-                "x": 670,
+                "x": 700,
                 "y": 240
               }
             ]
@@ -409,7 +409,7 @@
             },
             "vertices": [
               {
-                "x": 660,
+                "x": 700,
                 "y": 300
               }
             ]
@@ -461,7 +461,7 @@
             },
             "vertices": [
               {
-                "x": 290,
+                "x": 270,
                 "y": 240
               }
             ]
@@ -513,7 +513,7 @@
             },
             "vertices": [
               {
-                "x": 280,
+                "x": 260,
                 "y": 300
               }
             ]
@@ -662,12 +662,12 @@
             ],
             "id": "06eccb48-1e90-4751-a385-8142f7e2b827",
             "source": {
-              "x": 570,
+              "x": 620,
               "y": 200
             },
             "target": {
-              "x": 550,
-              "y": 340
+              "x": 610,
+              "y": 350
             },
             "vertices": []
           }
