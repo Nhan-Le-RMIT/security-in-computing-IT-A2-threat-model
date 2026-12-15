@@ -689,35 +689,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Boundary",
-              "name": "TB2",
-              "description": "",
-              "isTrustBoundary": true,
-              "hasOpenThreats": false,
-              "crossingFlows": [],
-              "containedElements": []
-            },
-            "labels": [
-              "TB2"
-            ],
-            "id": "20dbaa3f-9580-4494-8b03-5f5ab1ce773b",
-            "source": {
-              "x": 590,
-              "y": 200
-            },
-            "target": {
-              "x": 580,
-              "y": 360
-            },
-            "vertices": []
-          },
-          {
-            "shape": "trust-boundary-curve",
-            "width": 200,
-            "height": 100,
-            "zIndex": -1,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Boundary",
               "name": "TB1",
               "description": "",
               "isTrustBoundary": true,
@@ -731,12 +702,41 @@
             "id": "824610c9-91f3-4d1b-9787-d51b57a3c6bb",
             "source": {
               "x": 380,
-              "y": 210
+              "y": 200
             },
             "target": {
               "x": 370,
-              "y": 350
+              "y": 360
             }
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": -1,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "TB2",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "TB2"
+            ],
+            "id": "20dbaa3f-9580-4494-8b03-5f5ab1ce773b",
+            "source": {
+              "x": 610,
+              "y": 200
+            },
+            "target": {
+              "x": 600,
+              "y": 360
+            },
+            "vertices": []
           },
           {
             "position": {
@@ -857,12 +857,12 @@
           },
           {
             "position": {
-              "x": 401.9999999999999,
-              "y": 215
+              "x": 411.9999999999999,
+              "y": 200
             },
             "size": {
               "width": 150,
-              "height": 130
+              "height": 160
             },
             "attrs": {
               "text": {
@@ -1198,7 +1198,7 @@
             },
             "vertices": [
               {
-                "x": 720,
+                "x": 700,
                 "y": 250
               }
             ]
@@ -1250,7 +1250,7 @@
             },
             "vertices": [
               {
-                "x": 260,
+                "x": 270,
                 "y": 250
               }
             ]
@@ -1302,7 +1302,7 @@
             },
             "vertices": [
               {
-                "x": 250,
+                "x": 270,
                 "y": 310
               }
             ]
