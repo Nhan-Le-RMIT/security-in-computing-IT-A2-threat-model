@@ -2181,34 +2181,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Boundary",
-              "name": "TB1",
-              "description": "",
-              "isTrustBoundary": true,
-              "hasOpenThreats": false,
-              "crossingFlows": [],
-              "containedElements": []
-            },
-            "labels": [
-              "TB1"
-            ],
-            "id": "722158ce-7085-424e-8918-eadd64bf1eec",
-            "source": {
-              "x": 410,
-              "y": 210
-            },
-            "target": {
-              "x": 390,
-              "y": 380
-            }
-          },
-          {
-            "shape": "trust-boundary-curve",
-            "width": 200,
-            "height": 100,
-            "zIndex": -1,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Boundary",
               "name": "TB2",
               "description": "",
               "isTrustBoundary": true,
@@ -2221,12 +2193,40 @@
             ],
             "id": "062f3537-12a6-4f0c-acb6-904c50deecb7",
             "source": {
-              "x": 580,
-              "y": 210
+              "x": 620,
+              "y": 230
             },
             "target": {
-              "x": 560,
-              "y": 380
+              "x": 590,
+              "y": 360
+            }
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": -1,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "TB1",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "TB1"
+            ],
+            "id": "722158ce-7085-424e-8918-eadd64bf1eec",
+            "source": {
+              "x": 370,
+              "y": 230
+            },
+            "target": {
+              "x": 340,
+              "y": 360
             }
           },
           {
@@ -2348,16 +2348,16 @@
           },
           {
             "position": {
-              "x": 445,
-              "y": 260
+              "x": 405,
+              "y": 215
             },
             "size": {
-              "width": 60,
-              "height": 60
+              "width": 160,
+              "height": 150
             },
             "attrs": {
               "text": {
-                "text": "API"
+                "text": "Flask Web Application"
               },
               "body": {
                 "stroke": "#333333",
@@ -2453,7 +2453,7 @@
             "id": "82cbb811-df8d-49de-b4c2-db52370b5b14",
             "data": {
               "type": "tm.Process",
-              "name": "API",
+              "name": "Flask Web Application",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -2467,30 +2467,234 @@
             }
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "HTTPS 200 OK",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "HTTPS 200 OK"
+            ],
+            "id": "ff0ae0e4-002f-4198-a319-1a87fc69d0a7",
+            "source": {
+              "cell": "82cbb811-df8d-49de-b4c2-db52370b5b14",
+              "port": "71aba6e6-2f2f-4a39-a121-4532834121d1"
+            },
+            "target": {
+              "cell": "83eed4cc-8d1f-4a5d-950b-0f823e428f52",
+              "port": "f46ea082-78f0-4e98-93e7-9a4d0fc481df"
+            },
+            "vertices": [
+              {
+                "x": 260,
+                "y": 260
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "HTTPS POST /admin/ping",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "HTTPS POST /admin/ping"
+            ],
+            "id": "160742fd-5ef9-4ebb-8b91-cc814c8bbf0e",
+            "source": {
+              "cell": "83eed4cc-8d1f-4a5d-950b-0f823e428f52",
+              "port": "f46ea082-78f0-4e98-93e7-9a4d0fc481df"
+            },
+            "target": {
+              "cell": "82cbb811-df8d-49de-b4c2-db52370b5b14",
+              "port": "71aba6e6-2f2f-4a39-a121-4532834121d1"
+            },
+            "vertices": [
+              {
+                "x": 240,
+                "y": 320
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "OS command",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "OS command"
+            ],
+            "id": "87d7c5f0-9d5a-4259-9b2b-fc2d0f4feabe",
+            "source": {
+              "cell": "82cbb811-df8d-49de-b4c2-db52370b5b14",
+              "port": "1c5418f7-62c1-478c-b8a4-616a73446066"
+            },
+            "target": {
+              "cell": "40d140f7-9327-4e05-a2d1-0e8cbf0c1a33",
+              "port": "28e04457-f31e-48bb-9d00-fa61f71ab38c"
+            },
+            "vertices": [
+              {
+                "x": 720,
+                "y": 320
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Ping Result",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Ping Result"
+            ],
+            "id": "43f2a9b6-36d6-4db8-9059-81d9a2b1cade",
+            "source": {
+              "cell": "40d140f7-9327-4e05-a2d1-0e8cbf0c1a33",
+              "port": "28e04457-f31e-48bb-9d00-fa61f71ab38c"
+            },
+            "target": {
+              "cell": "82cbb811-df8d-49de-b4c2-db52370b5b14",
+              "port": "1c5418f7-62c1-478c-b8a4-616a73446066"
+            },
+            "vertices": [
+              {
+                "x": 710,
+                "y": 260
+              }
+            ]
+          },
+          {
             "position": {
-              "x": 824,
-              "y": 260
+              "x": 870,
+              "y": 240
             },
             "size": {
-              "width": 120,
-              "height": 60
+              "width": 110,
+              "height": 100
             },
             "attrs": {
               "text": {
-                "text": "File System"
+                "text": "OS Subprocess"
               },
-              "topLine": {
-                "strokeWidth": 1.5,
-                "strokeDasharray": null
-              },
-              "bottomLine": {
+              "body": {
+                "stroke": "#333333",
                 "strokeWidth": 1.5,
                 "strokeDasharray": null
               }
             },
             "visible": true,
-            "shape": "store",
-            "zIndex": 3,
+            "shape": "process",
             "ports": {
               "groups": {
                 "top": {
@@ -2557,246 +2761,38 @@
               "items": [
                 {
                   "group": "top",
-                  "id": "33bad7d6-50f4-44f2-b07d-f06de0cc57d3"
+                  "id": "f3406dac-6730-44dc-b965-c0d234c4fe98"
                 },
                 {
                   "group": "right",
-                  "id": "87f32b75-6d08-4d7b-934c-19cdfbea0bde"
+                  "id": "fed34c80-09bf-4c14-b3db-332f1b322860"
                 },
                 {
                   "group": "bottom",
-                  "id": "3b2bee7d-9b12-4f24-999f-4b87d139aaf8"
+                  "id": "ae96ed17-5318-4b47-88e4-1b9e927b2548"
                 },
                 {
                   "group": "left",
-                  "id": "1d489d5f-72e7-43e3-9988-6b3f2055b377"
+                  "id": "28e04457-f31e-48bb-9d00-fa61f71ab38c"
                 }
               ]
             },
-            "id": "2f87ab55-9429-4a7b-9be5-f0efcd580bea",
+            "id": "40d140f7-9327-4e05-a2d1-0e8cbf0c1a33",
+            "zIndex": 11,
             "data": {
-              "type": "tm.Store",
-              "name": "File System",
+              "type": "tm.Process",
+              "name": "OS Subprocess",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
-              "isALog": false,
-              "isEncrypted": false,
-              "isSigned": false,
-              "storesCredentials": false,
-              "storesInventory": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
               "threats": []
             }
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "HTTPS POST /api/statement",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": true,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "HTTPS POST /api/statement"
-            ],
-            "id": "160742fd-5ef9-4ebb-8b91-cc814c8bbf0e",
-            "source": {
-              "cell": "83eed4cc-8d1f-4a5d-950b-0f823e428f52",
-              "port": "f46ea082-78f0-4e98-93e7-9a4d0fc481df"
-            },
-            "target": {
-              "cell": "82cbb811-df8d-49de-b4c2-db52370b5b14",
-              "port": "71aba6e6-2f2f-4a39-a121-4532834121d1"
-            },
-            "vertices": [
-              {
-                "x": 300,
-                "y": 320
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "HTTPS 200 OK",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": true,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "HTTPS 200 OK"
-            ],
-            "id": "ff0ae0e4-002f-4198-a319-1a87fc69d0a7",
-            "source": {
-              "cell": "82cbb811-df8d-49de-b4c2-db52370b5b14",
-              "port": "71aba6e6-2f2f-4a39-a121-4532834121d1"
-            },
-            "target": {
-              "cell": "83eed4cc-8d1f-4a5d-950b-0f823e428f52",
-              "port": "f46ea082-78f0-4e98-93e7-9a4d0fc481df"
-            },
-            "vertices": [
-              {
-                "x": 300,
-                "y": 260
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "OS command",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": true,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "OS command"
-            ],
-            "id": "87d7c5f0-9d5a-4259-9b2b-fc2d0f4feabe",
-            "source": {
-              "cell": "82cbb811-df8d-49de-b4c2-db52370b5b14",
-              "port": "1c5418f7-62c1-478c-b8a4-616a73446066"
-            },
-            "target": {
-              "cell": "2f87ab55-9429-4a7b-9be5-f0efcd580bea",
-              "port": "1d489d5f-72e7-43e3-9988-6b3f2055b377"
-            },
-            "vertices": [
-              {
-                "x": 660,
-                "y": 320
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Generated PDF File",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": true,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Generated PDF File"
-            ],
-            "id": "43f2a9b6-36d6-4db8-9059-81d9a2b1cade",
-            "source": {
-              "cell": "2f87ab55-9429-4a7b-9be5-f0efcd580bea",
-              "port": "1d489d5f-72e7-43e3-9988-6b3f2055b377"
-            },
-            "target": {
-              "cell": "82cbb811-df8d-49de-b4c2-db52370b5b14",
-              "port": "1c5418f7-62c1-478c-b8a4-616a73446066"
-            },
-            "vertices": [
-              {
-                "x": 660,
-                "y": 260
-              }
-            ]
           }
         ]
       },
