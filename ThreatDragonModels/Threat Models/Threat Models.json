@@ -1275,7 +1275,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "HTTPS GET /transfer",
+              "name": "HTTP GET /transfer",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1289,7 +1289,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "HTTPS GET /transfer"
+              "HTTP GET /transfer"
             ],
             "id": "569bba31-38ca-4ae0-b6e7-0fd71b63242f",
             "source": {
