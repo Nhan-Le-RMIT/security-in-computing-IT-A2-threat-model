@@ -2193,11 +2193,11 @@
             ],
             "id": "062f3537-12a6-4f0c-acb6-904c50deecb7",
             "source": {
-              "x": 620,
+              "x": 610,
               "y": 230
             },
             "target": {
-              "x": 590,
+              "x": 600,
               "y": 360
             }
           },
@@ -2225,7 +2225,7 @@
               "y": 230
             },
             "target": {
-              "x": 340,
+              "x": 360,
               "y": 360
             }
           },
@@ -2695,6 +2695,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 11,
             "ports": {
               "groups": {
                 "top": {
@@ -2778,7 +2779,6 @@
               ]
             },
             "id": "40d140f7-9327-4e05-a2d1-0e8cbf0c1a33",
-            "zIndex": 11,
             "data": {
               "type": "tm.Process",
               "name": "OS Subprocess",
