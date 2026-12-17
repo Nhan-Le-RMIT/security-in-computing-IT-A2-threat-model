@@ -30,7 +30,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Boundary",
-              "name": "Internet",
+              "name": "Internet to Web Server",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -61,7 +61,7 @@
             },
             "attrs": {
               "text": {
-                "text": "User"
+                "text": "Bank Customer"
               },
               "body": {
                 "stroke": "#333333",
@@ -157,7 +157,7 @@
             "id": "e0ee0ad8-e1a7-4427-94df-80c8e8a542e2",
             "data": {
               "type": "tm.Actor",
-              "name": "User",
+              "name": "Bank Customer",
               "description": "",
               "isTrustBoundary": false,
               "outOfScope": false,
@@ -306,7 +306,7 @@
                 "repudiation": 0,
                 "informationDisclosure": 0,
                 "denialOfService": 0,
-                "elevationOfPrivilege": 1
+                "elevationOfPrivilege": 2
               }
             }
           },
@@ -382,7 +382,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "User Account",
+              "name": "HTTPS 200 OK",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -396,7 +396,59 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "User Account"
+              "HTTPS 200 OK"
+            ],
+            "id": "75875ad0-acfa-435e-aef0-b0abd6927be3",
+            "source": {
+              "cell": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
+              "port": "2f6272e5-2504-494c-9ba5-80f3b73654ba"
+            },
+            "target": {
+              "cell": "e0ee0ad8-e1a7-4427-94df-80c8e8a542e2",
+              "port": "cb730194-4b91-42c8-9754-71043b5155bb"
+            },
+            "vertices": [
+              {
+                "x": 270,
+                "y": 240
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "User Details",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "User Details"
             ],
             "id": "b4e79f47-7ba7-45c2-8cf8-55110414f47f",
             "source": {
@@ -463,58 +515,6 @@
               {
                 "x": 260,
                 "y": 300
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "HTTPS 200 OK",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": true,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "HTTPS 200 OK"
-            ],
-            "id": "75875ad0-acfa-435e-aef0-b0abd6927be3",
-            "source": {
-              "cell": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
-              "port": "2f6272e5-2504-494c-9ba5-80f3b73654ba"
-            },
-            "target": {
-              "cell": "e0ee0ad8-e1a7-4427-94df-80c8e8a542e2",
-              "port": "cb730194-4b91-42c8-9754-71043b5155bb"
-            },
-            "vertices": [
-              {
-                "x": 270,
-                "y": 240
               }
             ]
           },
@@ -650,7 +650,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Boundary",
-              "name": "Application",
+              "name": "Internal",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -658,7 +658,7 @@
               "containedElements": []
             },
             "labels": [
-              "Application"
+              "Internal"
             ],
             "id": "06eccb48-1e90-4751-a385-8142f7e2b827",
             "source": {
