@@ -529,7 +529,7 @@
             },
             "attrs": {
               "text": {
-                "text": "Credential Database"
+                "text": "SQLi Database"
               },
               "topLine": {
                 "strokeWidth": 1.5,
@@ -628,7 +628,7 @@
             "id": "683969aa-51eb-4567-b0f2-346b7c521b92",
             "data": {
               "type": "tm.Store",
-              "name": "Credential Database",
+              "name": "SQLi Database",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -640,6 +640,13 @@
               "storesCredentials": true,
               "storesInventory": false,
               "threats": []
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
