@@ -1391,7 +1391,7 @@
             },
             "attrs": {
               "text": {
-                "text": "User:5001"
+                "text": "User"
               },
               "body": {
                 "stroke": "#333333",
@@ -1487,7 +1487,7 @@
             "id": "673e8d10-a9a3-48a7-99b6-69baf9238ff8",
             "data": {
               "type": "tm.Actor",
-              "name": "User:5001",
+              "name": "User",
               "description": "",
               "isTrustBoundary": false,
               "outOfScope": false,
@@ -1752,7 +1752,7 @@
             },
             "attrs": {
               "text": {
-                "text": "Attacker:5002"
+                "text": "Attacker"
               },
               "body": {
                 "stroke": "#333333",
@@ -1848,7 +1848,7 @@
             "id": "85712e98-7b1a-4370-8793-dfe7ce7fa305",
             "data": {
               "type": "tm.Actor",
-              "name": "Attacker:5002",
+              "name": "Attacker",
               "description": "",
               "isTrustBoundary": false,
               "outOfScope": false,
