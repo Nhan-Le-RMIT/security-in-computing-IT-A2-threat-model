@@ -2284,7 +2284,7 @@
             },
             "attrs": {
               "text": {
-                "text": "User:5001"
+                "text": "User"
               },
               "body": {
                 "stroke": "#333333",
@@ -2380,7 +2380,7 @@
             "id": "83eed4cc-8d1f-4a5d-950b-0f823e428f52",
             "data": {
               "type": "tm.Actor",
-              "name": "User:5001",
+              "name": "User",
               "description": "",
               "isTrustBoundary": false,
               "outOfScope": false,
@@ -2404,8 +2404,8 @@
                 "text": "Flask Web Application"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -2502,12 +2502,34 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "ca4cfcf0-5e81-41f8-883f-a45bc8e6b1c8",
+                  "title": "OS Command Injection on /admin/ping",
+                  "status": "Open",
+                  "severity": "Critical",
+                  "type": "Elevation of privilege",
+                  "description": "An attacker injects shell metacharacters (such as ;, &&, or |) into the host parameter of HTTPS POST /admin/ping. Because the Flask Web Application passes unsanitized input to an OS Subprocess, arbitrary system commands execute on the host server.",
+                  "mitigation": "Avoid invoking shell commands directly (or use subprocess.run([\"ping\", \"-c\", \"1\", target], shell=False) with an argument list instead of a shell string), and strictly validate input against an allowlist of valid IPv4/IPv6 addresses or hostnames.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 18,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 2
+              }
             }
           },
           {
@@ -3484,6 +3506,6 @@
     ],
     "diagramTop": 5,
     "reviewer": "",
-    "threatTop": 17
+    "threatTop": 18
   }
 }
