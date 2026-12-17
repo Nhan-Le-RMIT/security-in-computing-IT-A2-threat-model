@@ -2708,7 +2708,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Ping Result",
+              "name": "Command Result",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -2722,7 +2722,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Ping Result"
+              "Command Result"
             ],
             "id": "43f2a9b6-36d6-4db8-9059-81d9a2b1cade",
             "source": {
