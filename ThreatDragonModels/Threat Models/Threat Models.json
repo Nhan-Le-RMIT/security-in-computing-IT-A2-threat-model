@@ -382,7 +382,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "HTTP 200 OK",
+              "name": "User Account",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -396,20 +396,20 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "HTTP 200 OK"
+              "User Account"
             ],
-            "id": "75875ad0-acfa-435e-aef0-b0abd6927be3",
+            "id": "b4e79f47-7ba7-45c2-8cf8-55110414f47f",
             "source": {
-              "cell": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
-              "port": "2f6272e5-2504-494c-9ba5-80f3b73654ba"
+              "cell": "683969aa-51eb-4567-b0f2-346b7c521b92",
+              "port": "c22e8d16-2c49-4af0-9827-8b38417e47ec"
             },
             "target": {
-              "cell": "e0ee0ad8-e1a7-4427-94df-80c8e8a542e2",
-              "port": "cb730194-4b91-42c8-9754-71043b5155bb"
+              "cell": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
+              "port": "ee584432-78fc-4b0a-b255-cb5c99de8427"
             },
             "vertices": [
               {
-                "x": 270,
+                "x": 700,
                 "y": 240
               }
             ]
@@ -434,7 +434,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "HTTP POST /login",
+              "name": "HTTPS POST /login",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -448,7 +448,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "HTTP POST /login"
+              "HTTPS POST /login"
             ],
             "id": "a947e44b-c27e-45a1-b98e-7e3a7dbbfef7",
             "source": {
@@ -486,7 +486,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "User Account",
+              "name": "HTTPS 200 OK",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -500,20 +500,20 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "User Account"
+              "HTTPS 200 OK"
             ],
-            "id": "b4e79f47-7ba7-45c2-8cf8-55110414f47f",
+            "id": "75875ad0-acfa-435e-aef0-b0abd6927be3",
             "source": {
-              "cell": "683969aa-51eb-4567-b0f2-346b7c521b92",
-              "port": "c22e8d16-2c49-4af0-9827-8b38417e47ec"
+              "cell": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
+              "port": "2f6272e5-2504-494c-9ba5-80f3b73654ba"
             },
             "target": {
-              "cell": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
-              "port": "ee584432-78fc-4b0a-b255-cb5c99de8427"
+              "cell": "e0ee0ad8-e1a7-4427-94df-80c8e8a542e2",
+              "port": "cb730194-4b91-42c8-9754-71043b5155bb"
             },
             "vertices": [
               {
-                "x": 700,
+                "x": 270,
                 "y": 240
               }
             ]
