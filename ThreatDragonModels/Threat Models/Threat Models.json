@@ -30,7 +30,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Boundary",
-              "name": "TB1",
+              "name": "Internet",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -38,7 +38,7 @@
               "containedElements": []
             },
             "labels": [
-              "TB1"
+              "Internet"
             ],
             "id": "51ad2e81-3a7f-403c-8858-dc01fa06dfd4",
             "source": {
@@ -330,58 +330,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Account Balance & History",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": true,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Account Balance & History"
-            ],
-            "id": "b4e79f47-7ba7-45c2-8cf8-55110414f47f",
-            "source": {
-              "cell": "683969aa-51eb-4567-b0f2-346b7c521b92",
-              "port": "c22e8d16-2c49-4af0-9827-8b38417e47ec"
-            },
-            "target": {
-              "cell": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
-              "port": "ee584432-78fc-4b0a-b255-cb5c99de8427"
-            },
-            "vertices": [
-              {
-                "x": 700,
-                "y": 240
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "SQL Query",
               "description": "",
               "outOfScope": false,
@@ -519,6 +467,58 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "User Account",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "User Account"
+            ],
+            "id": "b4e79f47-7ba7-45c2-8cf8-55110414f47f",
+            "source": {
+              "cell": "683969aa-51eb-4567-b0f2-346b7c521b92",
+              "port": "c22e8d16-2c49-4af0-9827-8b38417e47ec"
+            },
+            "target": {
+              "cell": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
+              "port": "ee584432-78fc-4b0a-b255-cb5c99de8427"
+            },
+            "vertices": [
+              {
+                "x": 700,
+                "y": 240
+              }
+            ]
+          },
+          {
             "position": {
               "x": 850,
               "y": 240
@@ -529,7 +529,7 @@
             },
             "attrs": {
               "text": {
-                "text": "SQLi Database"
+                "text": "SQLite Database"
               },
               "topLine": {
                 "strokeWidth": 1.5,
@@ -628,7 +628,7 @@
             "id": "683969aa-51eb-4567-b0f2-346b7c521b92",
             "data": {
               "type": "tm.Store",
-              "name": "SQLi Database",
+              "name": "SQLite Database",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -640,13 +640,6 @@
               "storesCredentials": true,
               "storesInventory": false,
               "threats": []
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
             }
           },
           {
@@ -657,7 +650,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Boundary",
-              "name": "TB2",
+              "name": "Application",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -665,7 +658,7 @@
               "containedElements": []
             },
             "labels": [
-              "TB2"
+              "Application"
             ],
             "id": "06eccb48-1e90-4751-a385-8142f7e2b827",
             "source": {
