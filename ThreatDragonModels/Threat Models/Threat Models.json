@@ -171,7 +171,7 @@
           {
             "position": {
               "x": 410,
-              "y": 195
+              "y": 190
             },
             "size": {
               "width": 160,
@@ -287,26 +287,26 @@
               "privilegeLevel": "",
               "threats": [
                 {
-                  "id": "ac60b24c-9e79-42ec-b56f-059eea6a7924",
-                  "title": "SQL Injection via Unsafe User Input",
+                  "id": "ed445c24-fda9-4180-a86e-8afad5b4d0a4",
+                  "title": "SQL Injection Authentication Bypass on /login",
                   "status": "Open",
-                  "severity": "Critical",
-                  "type": "Tampering",
-                  "description": "An attacker sends malicious input that can manipulate the intended SQL query in the code space. The attacker manipulates the account_id or search filter parameter sent to the Banking API.",
-                  "mitigation": "Layer 1 - Transport Layer Protection: Deploy a Web Application Firewall to detect and block common SQLi input such as ' OR 1=1, UNION SELECT.\n\nLayer 2 - Input Validation (Python): Implement string validation (encode special characters, etc.) to reject malicious payloads early.",
+                  "severity": "TBD",
+                  "type": "Elevation of privilege",
+                  "description": "An attacker sends malicious SQL input in the HTTP POST /login request to manipulate the database query in the Flask Web Application, bypassing authentication and gaining unauthorized account access.",
+                  "mitigation": "Use parameterized queries (? placeholders) or an ORM (like SQLAlchemy) for all SQLite queries in Flask instead of string concatenation, and verify password hashes in Python.",
                   "modelType": "STRIDE",
                   "new": false,
-                  "number": 6,
+                  "number": 15,
                   "score": ""
                 }
               ],
               "threatFrequency": {
                 "spoofing": 0,
-                "tampering": 9,
+                "tampering": 8,
                 "repudiation": 0,
                 "informationDisclosure": 0,
                 "denialOfService": 0,
-                "elevationOfPrivilege": 0
+                "elevationOfPrivilege": 1
               }
             }
           },
@@ -3440,6 +3440,6 @@
     ],
     "diagramTop": 5,
     "reviewer": "",
-    "threatTop": 8
+    "threatTop": 15
   }
 }
