@@ -38,8 +38,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "52a98117-7ba6-42c2-9d9a-693e57b7a611",
             "zIndex": -1,
+            "id": "52a98117-7ba6-42c2-9d9a-693e57b7a611",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "Internal Network Boundary",
@@ -469,7 +469,64 @@
               "cell": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
               "port": "2f6272e5-2504-494c-9ba5-80f3b73654ba"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": 310,
+                "y": 290
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "HTTPS 200 OK",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "HTTPS 200 OK"
+            ],
+            "id": "9ac09dcc-173e-48f2-92d5-c617faefd1ce",
+            "source": {
+              "cell": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
+              "port": "2f6272e5-2504-494c-9ba5-80f3b73654ba"
+            },
+            "target": {
+              "cell": "6817275e-1463-45d0-9d17-9b61d0af5bc8",
+              "port": "9b2afdf6-afb0-44a7-bab6-bb50c2770c26"
+            },
+            "vertices": [
+              {
+                "x": 310,
+                "y": 250
+              }
+            ]
           },
           {
             "position": {
@@ -615,12 +672,12 @@
             ],
             "id": "51ad2e81-3a7f-403c-8858-dc01fa06dfd4",
             "source": {
-              "x": 340,
+              "x": 330,
               "y": 150
             },
             "target": {
               "x": 320,
-              "y": 480
+              "y": 500
             },
             "vertices": [
               {
@@ -650,6 +707,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 14,
             "ports": {
               "groups": {
                 "top": {
@@ -733,7 +791,6 @@
               ]
             },
             "id": "6817275e-1463-45d0-9d17-9b61d0af5bc8",
-            "zIndex": 14,
             "data": {
               "type": "tm.Process",
               "name": "Web Browser",
