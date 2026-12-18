@@ -1638,7 +1638,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
+              "name": "INSERT / UPDATE SQL Query",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1652,7 +1652,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Data Flow"
+              "INSERT / UPDATE SQL Query"
             ],
             "id": "a67eb7aa-0752-452e-96f4-f70c15de6556",
             "source": {
@@ -1663,7 +1663,22 @@
               "cell": "c265ff69-1e84-4909-acc6-37f922ef3ed7",
               "port": "558fcc30-2461-4af6-b9fa-b91dc04b6258"
             },
-            "vertices": []
+            "vertices": [],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           },
           {
             "position": {
