@@ -174,16 +174,16 @@
           },
           {
             "position": {
-              "x": 450,
-              "y": 195
+              "x": 440,
+              "y": 200
             },
             "size": {
-              "width": 160,
-              "height": 150
+              "width": 130,
+              "height": 140
             },
             "attrs": {
               "text": {
-                "text": "Flask Web Application"
+                "text": "Web Application"
               },
               "body": {
                 "stroke": "red",
@@ -279,7 +279,7 @@
             "id": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
             "data": {
               "type": "tm.Process",
-              "name": "Flask Web Application",
+              "name": "Web Application",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
