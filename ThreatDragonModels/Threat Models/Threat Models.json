@@ -1823,8 +1823,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "d0c0b011-ca55-458b-99df-52b80c31d60d",
             "zIndex": -1,
+            "id": "d0c0b011-ca55-458b-99df-52b80c31d60d",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "Internal Network Boundary",
@@ -1842,7 +1842,7 @@
           },
           {
             "position": {
-              "x": -130,
+              "x": -190,
               "y": 270
             },
             "size": {
@@ -2090,7 +2090,7 @@
                 }
               ],
               "threatFrequency": {
-                "spoofing": 1,
+                "spoofing": 2,
                 "tampering": 0,
                 "repudiation": 0,
                 "informationDisclosure": 0,
@@ -2360,52 +2360,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "User Input",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "User Input"
-            ],
-            "id": "92d26b37-723e-4951-af2f-769e5ccd296a",
-            "source": {
-              "cell": "673e8d10-a9a3-48a7-99b6-69baf9238ff8",
-              "port": "d56a7418-58bc-449f-aeef-b36c66b9c0f9"
-            },
-            "target": {
-              "cell": "361f38ba-5659-42a6-86a4-5d8be0a3bd43",
-              "port": "8038d885-bea9-4933-9111-5c564839944f"
-            }
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "Malicious HTML Page / Link (Auto-submit Form)",
               "description": "",
               "outOfScope": false,
@@ -2551,55 +2505,6 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": "block"
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Transaction Database",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": true,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": [
-                "d0c0b011-ca55-458b-99df-52b80c31d60d"
-              ]
-            },
-            "labels": [
-              "Transaction Database"
-            ],
-            "id": "8ec520a5-1ec8-4daa-8156-40f2d1398b1b",
-            "source": {
-              "cell": "45345a79-fc29-42e5-81c0-07d50e50cc62",
-              "port": "b7d036a7-8cf4-4689-a902-0cd2c77bfb92"
-            },
-            "target": {
-              "cell": "d9b1ae4c-ebac-46ab-9c4e-6fb6514be3fc",
-              "port": "13e8ed68-fc65-4140-8e0d-25ccbd43798a"
-            },
-            "vertices": []
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
                   "name": ""
                 },
                 "strokeDasharray": null
@@ -2637,6 +2542,101 @@
               "port": "396c0273-d8f6-46e7-94da-8bbf138d6168"
             },
             "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": "block"
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Transfer Request / Status Response",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": true,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": [
+                "d0c0b011-ca55-458b-99df-52b80c31d60d"
+              ]
+            },
+            "labels": [
+              "Transfer Request / Status Response"
+            ],
+            "id": "8ec520a5-1ec8-4daa-8156-40f2d1398b1b",
+            "source": {
+              "cell": "45345a79-fc29-42e5-81c0-07d50e50cc62",
+              "port": "b7d036a7-8cf4-4689-a902-0cd2c77bfb92"
+            },
+            "target": {
+              "cell": "d9b1ae4c-ebac-46ab-9c4e-6fb6514be3fc",
+              "port": "13e8ed68-fc65-4140-8e0d-25ccbd43798a"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Valid Banking Session",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Valid Banking Session"
+            ],
+            "id": "92d26b37-723e-4951-af2f-769e5ccd296a",
+            "source": {
+              "cell": "673e8d10-a9a3-48a7-99b6-69baf9238ff8",
+              "port": "d56a7418-58bc-449f-aeef-b36c66b9c0f9"
+            },
+            "target": {
+              "cell": "361f38ba-5659-42a6-86a4-5d8be0a3bd43",
+              "port": "8038d885-bea9-4933-9111-5c564839944f"
+            }
           },
           {
             "position": {
@@ -2782,13 +2782,13 @@
               "y": 190
             },
             "target": {
-              "x": 290,
+              "x": 330,
               "y": 540
             },
             "vertices": [
               {
-                "x": 370,
-                "y": 350
+                "x": 390,
+                "y": 340
               }
             ]
           },
@@ -2813,6 +2813,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 13,
             "ports": {
               "groups": {
                 "top": {
@@ -2896,7 +2897,6 @@
               ]
             },
             "id": "d9b1ae4c-ebac-46ab-9c4e-6fb6514be3fc",
-            "zIndex": 13,
             "data": {
               "type": "tm.Process",
               "name": "Internal API",
