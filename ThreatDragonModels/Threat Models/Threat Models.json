@@ -1860,7 +1860,7 @@
             },
             "attrs": {
               "text": {
-                "text": "Web Application"
+                "text": "Online Banking\nWeb Application"
               },
               "body": {
                 "stroke": "red",
@@ -1956,7 +1956,7 @@
             "id": "45345a79-fc29-42e5-81c0-07d50e50cc62",
             "data": {
               "type": "tm.Process",
-              "name": "Web Application",
+              "name": "Online Banking\nWeb Application",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
