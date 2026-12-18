@@ -1701,6 +1701,39 @@
         "cells": [
           {
             "position": {
+              "x": 720,
+              "y": 210
+            },
+            "size": {
+              "width": 240,
+              "height": 180
+            },
+            "attrs": {
+              "label": {
+                "text": "Internal Network Boundary"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "d0c0b011-ca55-458b-99df-52b80c31d60d",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Internal Network Boundary",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [
+                "8ec520a5-1ec8-4daa-8156-40f2d1398b1b",
+                "ffce1937-b374-4f36-9788-350b1cf01886"
+              ],
+              "containedElements": [
+                "3bc6085f-2bc8-4815-863b-4d0be243e02d"
+              ]
+            }
+          },
+          {
+            "position": {
               "x": -130,
               "y": 270
             },
@@ -1960,7 +1993,7 @@
           },
           {
             "position": {
-              "x": 836,
+              "x": 746,
               "y": 270
             },
             "size": {
@@ -2380,7 +2413,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "d0c0b011-ca55-458b-99df-52b80c31d60d"
+              ]
             },
             "labels": [
               "Transaction Database"
@@ -2396,7 +2431,7 @@
             },
             "vertices": [
               {
-                "x": 680,
+                "x": 640,
                 "y": 320
               }
             ]
@@ -2432,7 +2467,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "d0c0b011-ca55-458b-99df-52b80c31d60d"
+              ]
             },
             "labels": [
               "Data Flow"
@@ -2448,7 +2485,7 @@
             },
             "vertices": [
               {
-                "x": 680,
+                "x": 640,
                 "y": 280
               }
             ]
@@ -2526,6 +2563,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 11,
             "ports": {
               "groups": {
                 "top": {
@@ -2609,7 +2647,6 @@
               ]
             },
             "id": "361f38ba-5659-42a6-86a4-5d8be0a3bd43",
-            "zIndex": 11,
             "data": {
               "type": "tm.Process",
               "name": "Web Browser",
@@ -2633,7 +2670,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Boundary",
-              "name": "TB2",
+              "name": "Internet Trust Boundary",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -2641,7 +2678,7 @@
               "containedElements": []
             },
             "labels": [
-              "TB2"
+              "Internet Trust Boundary"
             ],
             "id": "8510693d-fcbe-42c2-a129-c2c9c5ec14c1",
             "source": {
@@ -2649,12 +2686,12 @@
               "y": 190
             },
             "target": {
-              "x": 370,
-              "y": 490
+              "x": 290,
+              "y": 540
             },
             "vertices": [
               {
-                "x": 400,
+                "x": 370,
                 "y": 350
               }
             ]
