@@ -24,11 +24,11 @@
         "cells": [
           {
             "position": {
-              "x": 750,
+              "x": 700,
               "y": 135
             },
             "size": {
-              "width": 400,
+              "width": 420,
               "height": 190
             },
             "attrs": {
@@ -488,53 +488,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Data Flow"
-            ],
-            "id": "a0a125d2-af58-480d-9d54-b6acf7f1f7a9",
-            "source": {
-              "cell": "daa9466b-9685-4c4a-91de-f014a0cdc49f",
-              "port": "b17fd8dd-9fa9-4b68-a326-53bc5245d03a"
-            },
-            "target": {
-              "cell": "683969aa-51eb-4567-b0f2-346b7c521b92",
-              "port": "c22e8d16-2c49-4af0-9827-8b38417e47ec"
-            },
-            "vertices": []
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "User Input/Credential",
               "description": "",
               "outOfScope": false,
@@ -562,8 +515,55 @@
             }
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "SELECT SQL Query",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "SELECT SQL Query"
+            ],
+            "id": "a0a125d2-af58-480d-9d54-b6acf7f1f7a9",
+            "source": {
+              "cell": "daa9466b-9685-4c4a-91de-f014a0cdc49f",
+              "port": "b17fd8dd-9fa9-4b68-a326-53bc5245d03a"
+            },
+            "target": {
+              "cell": "683969aa-51eb-4567-b0f2-346b7c521b92",
+              "port": "c22e8d16-2c49-4af0-9827-8b38417e47ec"
+            },
+            "vertices": []
+          },
+          {
             "position": {
-              "x": 990,
+              "x": 980,
               "y": 200
             },
             "size": {
@@ -841,7 +841,7 @@
           },
           {
             "position": {
-              "x": 780,
+              "x": 720,
               "y": 190
             },
             "size": {
