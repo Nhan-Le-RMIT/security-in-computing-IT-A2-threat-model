@@ -929,7 +929,7 @@
             },
             "attrs": {
               "text": {
-                "text": "User"
+                "text": "Customer"
               },
               "body": {
                 "stroke": "#333333",
@@ -1025,7 +1025,7 @@
             "id": "59a951cc-37d0-4b43-bf55-1b5dfae2212e",
             "data": {
               "type": "tm.Actor",
-              "name": "User",
+              "name": "Customer",
               "description": "",
               "isTrustBoundary": false,
               "outOfScope": false,
@@ -1033,6 +1033,13 @@
               "hasOpenThreats": false,
               "providesAuthentication": false,
               "threats": []
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
