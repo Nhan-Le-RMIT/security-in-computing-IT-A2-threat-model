@@ -862,34 +862,6 @@
         "version": "2.6.2",
         "cells": [
           {
-            "shape": "trust-boundary-curve",
-            "width": 200,
-            "height": 100,
-            "zIndex": -1,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Boundary",
-              "name": "Internet Trust Boundary",
-              "description": "",
-              "isTrustBoundary": true,
-              "hasOpenThreats": false,
-              "crossingFlows": [],
-              "containedElements": []
-            },
-            "labels": [
-              "Internet Trust Boundary"
-            ],
-            "id": "824610c9-91f3-4d1b-9787-d51b57a3c6bb",
-            "source": {
-              "x": 330,
-              "y": 140
-            },
-            "target": {
-              "x": 300,
-              "y": 540
-            }
-          },
-          {
             "position": {
               "x": 805,
               "y": 175
@@ -921,6 +893,40 @@
                 "c265ff69-1e84-4909-acc6-37f922ef3ed7"
               ]
             }
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": -1,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "Internet Trust Boundary",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "Internet Trust Boundary"
+            ],
+            "id": "824610c9-91f3-4d1b-9787-d51b57a3c6bb",
+            "source": {
+              "x": 310,
+              "y": 110
+            },
+            "target": {
+              "x": 290,
+              "y": 590
+            },
+            "vertices": [
+              {
+                "x": 340,
+                "y": 350
+              }
+            ]
           },
           {
             "position": {
