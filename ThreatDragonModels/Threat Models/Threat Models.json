@@ -1663,22 +1663,7 @@
               "cell": "c265ff69-1e84-4909-acc6-37f922ef3ed7",
               "port": "558fcc30-2461-4af6-b9fa-b91dc04b6258"
             },
-            "vertices": [],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
+            "vertices": []
           },
           {
             "position": {
