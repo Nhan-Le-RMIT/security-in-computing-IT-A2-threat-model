@@ -1701,11 +1701,11 @@
         "cells": [
           {
             "position": {
-              "x": 729.9999999999995,
-              "y": 175.00000000000097
+              "x": 730,
+              "y": 170
             },
             "size": {
-              "width": 420,
+              "width": 450,
               "height": 200
             },
             "attrs": {
@@ -1993,8 +1993,8 @@
           },
           {
             "position": {
-              "x": 996,
-              "y": 245
+              "x": 1016,
+              "y": 240
             },
             "size": {
               "width": 140,
@@ -2443,53 +2443,6 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "INSERT SQL Query",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "INSERT SQL Query"
-            ],
-            "id": "1acaf1ab-3c68-4ffc-b55d-e6d616f7898f",
-            "source": {
-              "cell": "d9b1ae4c-ebac-46ab-9c4e-6fb6514be3fc",
-              "port": "88a86b7b-cf85-414a-b7d9-dd98dc929862"
-            },
-            "target": {
-              "cell": "3bc6085f-2bc8-4815-863b-4d0be243e02d",
-              "port": "396c0273-d8f6-46e7-94da-8bbf138d6168"
-            },
-            "vertices": []
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
                   "name": "block"
                 },
                 "strokeDasharray": null
@@ -2527,6 +2480,53 @@
             "target": {
               "cell": "d9b1ae4c-ebac-46ab-9c4e-6fb6514be3fc",
               "port": "13e8ed68-fc65-4140-8e0d-25ccbd43798a"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "UPDATE SQL Query",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "UPDATE SQL Query"
+            ],
+            "id": "1acaf1ab-3c68-4ffc-b55d-e6d616f7898f",
+            "source": {
+              "cell": "d9b1ae4c-ebac-46ab-9c4e-6fb6514be3fc",
+              "port": "88a86b7b-cf85-414a-b7d9-dd98dc929862"
+            },
+            "target": {
+              "cell": "3bc6085f-2bc8-4815-863b-4d0be243e02d",
+              "port": "396c0273-d8f6-46e7-94da-8bbf138d6168"
             },
             "vertices": []
           },
