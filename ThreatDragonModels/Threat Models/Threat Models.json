@@ -417,73 +417,6 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "red",
-                "strokeWidth": 2.5,
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "HTTPS POST /login",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": true,
-              "isBidirectional": false,
-              "isEncrypted": true,
-              "isPublicNetwork": true,
-              "protocol": "",
-              "threats": [
-                {
-                  "id": "bd538ae9-a34d-4b17-a606-4705635920d9",
-                  "title": "New STRIDE threat",
-                  "status": "Open",
-                  "severity": "TBD",
-                  "type": "Tampering",
-                  "description": "Provide a description for this threat",
-                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
-                  "modelType": "STRIDE",
-                  "new": true,
-                  "number": 19,
-                  "score": ""
-                }
-              ],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "HTTPS POST /login"
-            ],
-            "id": "a947e44b-c27e-45a1-b98e-7e3a7dbbfef7",
-            "source": {
-              "cell": "6817275e-1463-45d0-9d17-9b61d0af5bc8",
-              "port": "9b2afdf6-afb0-44a7-bab6-bb50c2770c26"
-            },
-            "target": {
-              "cell": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
-              "port": "2f6272e5-2504-494c-9ba5-80f3b73654ba"
-            },
-            "vertices": [
-              {
-                "x": 310,
-                "y": 290
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
                 "stroke": "#333333",
                 "targetMarker": {
                   "name": "block"
@@ -585,6 +518,58 @@
               {
                 "x": 670,
                 "y": 250
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "HTTPS POST /login",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": true,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "HTTPS POST /login"
+            ],
+            "id": "a947e44b-c27e-45a1-b98e-7e3a7dbbfef7",
+            "source": {
+              "cell": "6817275e-1463-45d0-9d17-9b61d0af5bc8",
+              "port": "9b2afdf6-afb0-44a7-bab6-bb50c2770c26"
+            },
+            "target": {
+              "cell": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
+              "port": "2f6272e5-2504-494c-9ba5-80f3b73654ba"
+            },
+            "vertices": [
+              {
+                "x": 310,
+                "y": 290
               }
             ]
           },
