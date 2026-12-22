@@ -4367,20 +4367,20 @@
           },
           {
             "position": {
-              "x": 399.9999999999996,
-              "y": 225
+              "x": 399.9999999999995,
+              "y": 240
             },
             "size": {
               "width": 120,
-              "height": 150
+              "height": 120
             },
             "attrs": {
               "text": {
                 "text": "Online Banking\nWeb Application"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -4477,12 +4477,34 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "24bdda81-2a5e-41e0-93d3-bc3a76070f92",
+                  "title": "Insecure Direct Object Reference (IDOR) via Receipt Lookup Endpoint",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "An attacker alters the <id> parameter in the request sent from the Web Browser. Because the Online Banking Web Application and Internal API execute transactions against the SQLite Database without verifying that the requested receipt belongs to the currently logged-in user's session, the server returns a response containing another customer's private transaction and receipt data.",
+                  "mitigation": "- Server-Side Ownership Check: Always bind database queries to the authenticated user's session ID rather than trusting the <id> supplied in the URL.\n- Generic Error Page: When a user requests a receipt outside their authorized scope, return a generic error response instead of leaking account details or confirming whether another customer's ID exists.\n- Strict Server-Side Authentication & Least Privilege: Enforce session and role verification strictly on the server for every request, and use unpredictable IDs (such as UUIDs) alongside ownership checks if desired.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 24,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -5160,6 +5182,6 @@
     ],
     "diagramTop": 5,
     "reviewer": "",
-    "threatTop": 23
+    "threatTop": 24
   }
 }
