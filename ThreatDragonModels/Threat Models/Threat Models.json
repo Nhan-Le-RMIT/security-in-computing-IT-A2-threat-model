@@ -370,55 +370,6 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Dynamic SQL Query",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": true,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": [
-                "52a98117-7ba6-42c2-9d9a-693e57b7a611"
-              ]
-            },
-            "labels": [
-              "Dynamic SQL Query"
-            ],
-            "id": "b4e79f47-7ba7-45c2-8cf8-55110414f47f",
-            "source": {
-              "cell": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
-              "port": "ee584432-78fc-4b0a-b255-cb5c99de8427"
-            },
-            "target": {
-              "cell": "daa9466b-9685-4c4a-91de-f014a0cdc49f",
-              "port": "604abf34-4b8f-4929-b683-d2da075c7a28"
-            },
-            "vertices": []
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
                   "name": "block"
                 },
                 "strokeDasharray": null
@@ -560,6 +511,55 @@
                 "y": 250
               }
             ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "User Input / API Request",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": [
+                "52a98117-7ba6-42c2-9d9a-693e57b7a611"
+              ]
+            },
+            "labels": [
+              "User Input / API Request"
+            ],
+            "id": "b4e79f47-7ba7-45c2-8cf8-55110414f47f",
+            "source": {
+              "cell": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
+              "port": "ee584432-78fc-4b0a-b255-cb5c99de8427"
+            },
+            "target": {
+              "cell": "daa9466b-9685-4c4a-91de-f014a0cdc49f",
+              "port": "604abf34-4b8f-4929-b683-d2da075c7a28"
+            },
+            "vertices": []
           },
           {
             "position": {
