@@ -3373,8 +3373,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "a60ad016-2de0-46f9-89e4-ffb2a307186c",
             "zIndex": -1,
+            "id": "a60ad016-2de0-46f9-89e4-ffb2a307186c",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "Internal Network Boundary",
@@ -3630,9 +3630,9 @@
                   "title": "OS Command Injection on /admin/ping",
                   "status": "Open",
                   "severity": "Critical",
-                  "type": "Elevation of privilege",
+                  "type": "Tampering",
                   "description": "An attacker injects shell metacharacters (such as ;, &&, or |) into the host parameter of HTTPS POST /admin/ping. Because the Flask Web Application passes unsanitized input to an OS Subprocess, arbitrary system commands execute on the host server.",
-                  "mitigation": "Avoid invoking shell commands directly (or use subprocess.run([\"ping\", \"-c\", \"1\", target], shell=False) with an argument list instead of a shell string), and strictly validate input against an allowlist of valid IPv4/IPv6 addresses or hostnames.",
+                  "mitigation": "- Safe Subprocess Calls (shell=False): Never use shell=True with user input.\n- Strict Input Validation (Allowlisting): Restrict inputs strictly to expected patterns and reject any unexpected characters or path traversal sequences (../).\n- Least Privilege & Security Logging: Restrict administrative/system lookup endpoints to authorized admin users.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 18,
@@ -3641,65 +3641,13 @@
               ],
               "threatFrequency": {
                 "spoofing": 0,
-                "tampering": 0,
+                "tampering": 1,
                 "repudiation": 0,
                 "informationDisclosure": 0,
                 "denialOfService": 0,
                 "elevationOfPrivilege": 2
               }
             }
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "HTTPS 200 OK",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": true,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "HTTPS 200 OK"
-            ],
-            "id": "ff0ae0e4-002f-4198-a319-1a87fc69d0a7",
-            "source": {
-              "cell": "82cbb811-df8d-49de-b4c2-db52370b5b14",
-              "port": "71aba6e6-2f2f-4a39-a121-4532834121d1"
-            },
-            "target": {
-              "cell": "c3187ad5-ef58-423c-90e9-e1bb6817568f",
-              "port": "5e15fdae-09a2-463b-89c1-9d3ed4c1d0d4"
-            },
-            "vertices": [
-              {
-                "x": 290,
-                "y": 260
-              }
-            ]
           },
           {
             "shape": "flow",
@@ -3747,58 +3695,6 @@
               "port": "e820fffb-bd8c-4ac8-a76f-82eff0a70cc5"
             },
             "vertices": []
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "HTTPS POST /admin/ping",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": true,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "HTTPS POST /admin/ping"
-            ],
-            "id": "160742fd-5ef9-4ebb-8b91-cc814c8bbf0e",
-            "source": {
-              "cell": "c3187ad5-ef58-423c-90e9-e1bb6817568f",
-              "port": "5e15fdae-09a2-463b-89c1-9d3ed4c1d0d4"
-            },
-            "target": {
-              "cell": "82cbb811-df8d-49de-b4c2-db52370b5b14",
-              "port": "71aba6e6-2f2f-4a39-a121-4532834121d1"
-            },
-            "vertices": [
-              {
-                "x": 290,
-                "y": 310
-              }
-            ]
           },
           {
             "shape": "flow",
@@ -3909,6 +3805,110 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Shell Command",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Shell Command"
+            ],
+            "id": "160742fd-5ef9-4ebb-8b91-cc814c8bbf0e",
+            "source": {
+              "cell": "c3187ad5-ef58-423c-90e9-e1bb6817568f",
+              "port": "5e15fdae-09a2-463b-89c1-9d3ed4c1d0d4"
+            },
+            "target": {
+              "cell": "82cbb811-df8d-49de-b4c2-db52370b5b14",
+              "port": "71aba6e6-2f2f-4a39-a121-4532834121d1"
+            },
+            "vertices": [
+              {
+                "x": 290,
+                "y": 310
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Command Output",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Command Output"
+            ],
+            "id": "ff0ae0e4-002f-4198-a319-1a87fc69d0a7",
+            "source": {
+              "cell": "82cbb811-df8d-49de-b4c2-db52370b5b14",
+              "port": "71aba6e6-2f2f-4a39-a121-4532834121d1"
+            },
+            "target": {
+              "cell": "c3187ad5-ef58-423c-90e9-e1bb6817568f",
+              "port": "5e15fdae-09a2-463b-89c1-9d3ed4c1d0d4"
+            },
+            "vertices": [
+              {
+                "x": 290,
+                "y": 260
+              }
+            ]
+          },
+          {
             "position": {
               "x": 790,
               "y": 235
@@ -3922,8 +3922,8 @@
                 "text": "OS Subprocess"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -4020,12 +4020,34 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "116bc6be-3117-4f89-96e8-263549a296a3",
+                  "title": "System Information Disclosure via Raw Command Output and Error Messages",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Information disclosure",
+                  "description": "Returning raw stdout and stderr from the OS subprocess directly back to the Web Browser exposes internal file paths, OS details, tool versions, or sensitive file contents to an attacker.",
+                  "mitigation": "- Output Filtering & Generic Errors: Return only the intended formatted data (or a generic error message like \"Receipt not found\") to the user.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 23,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -4049,6 +4071,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 12,
             "ports": {
               "groups": {
                 "top": {
@@ -4132,7 +4155,6 @@
               ]
             },
             "id": "c3187ad5-ef58-423c-90e9-e1bb6817568f",
-            "zIndex": 12,
             "data": {
               "type": "tm.Process",
               "name": "Web Browser",
@@ -5088,6 +5110,6 @@
     ],
     "diagramTop": 5,
     "reviewer": "",
-    "threatTop": 22
+    "threatTop": 23
   }
 }
