@@ -4676,58 +4676,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "HTTPS GET /receipt/<id>",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "HTTPS GET /receipt/<id>"
-            ],
-            "id": "040fdb77-6adc-4d2e-88df-03ee732ad411",
-            "source": {
-              "cell": "d27eaf00-81c2-4dbd-93f6-76ab65c87d80",
-              "port": "7da80e30-368d-401d-86d9-fb5b8f4c14c6"
-            },
-            "target": {
-              "cell": "a750e2ea-e8a5-499e-9514-3f5618f12080",
-              "port": "0956b045-0b6c-47ba-b8a1-8f06708a57b6"
-            },
-            "vertices": [
-              {
-                "x": 250,
-                "y": 330
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "SELECT * FROM transactions WHERE id = ?",
               "description": "",
               "outOfScope": false,
@@ -4862,6 +4810,58 @@
               {
                 "x": 620,
                 "y": 265
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Receipt Request",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Receipt Request"
+            ],
+            "id": "040fdb77-6adc-4d2e-88df-03ee732ad411",
+            "source": {
+              "cell": "d27eaf00-81c2-4dbd-93f6-76ab65c87d80",
+              "port": "7da80e30-368d-401d-86d9-fb5b8f4c14c6"
+            },
+            "target": {
+              "cell": "a750e2ea-e8a5-499e-9514-3f5618f12080",
+              "port": "0956b045-0b6c-47ba-b8a1-8f06708a57b6"
+            },
+            "vertices": [
+              {
+                "x": 250,
+                "y": 330
               }
             ]
           },
@@ -5005,7 +5005,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "HTTPS 200 OK",
+              "name": "Receipt Response",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -5019,7 +5019,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "HTTPS 200 OK"
+              "Receipt Response"
             ],
             "id": "9fa969fc-279d-4b4a-930d-4f03924cc6f9",
             "source": {
