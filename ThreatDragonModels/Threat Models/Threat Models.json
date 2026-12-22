@@ -419,58 +419,6 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Login Credential",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Login Credential"
-            ],
-            "id": "9ac09dcc-173e-48f2-92d5-c617faefd1ce",
-            "source": {
-              "cell": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
-              "port": "2f6272e5-2504-494c-9ba5-80f3b73654ba"
-            },
-            "target": {
-              "cell": "6817275e-1463-45d0-9d17-9b61d0af5bc8",
-              "port": "9b2afdf6-afb0-44a7-bab6-bb50c2770c26"
-            },
-            "vertices": [
-              {
-                "x": 310,
-                "y": 250
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
                   "name": "block"
                 },
                 "strokeDasharray": null
@@ -558,6 +506,58 @@
               {
                 "x": 310,
                 "y": 290
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Auth Response /\nTranscation Results",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Auth Response /\nTranscation Results"
+            ],
+            "id": "9ac09dcc-173e-48f2-92d5-c617faefd1ce",
+            "source": {
+              "cell": "315d5262-e1d2-49b3-b01c-e2538c538a8e",
+              "port": "2f6272e5-2504-494c-9ba5-80f3b73654ba"
+            },
+            "target": {
+              "cell": "6817275e-1463-45d0-9d17-9b61d0af5bc8",
+              "port": "9b2afdf6-afb0-44a7-bab6-bb50c2770c26"
+            },
+            "vertices": [
+              {
+                "x": 310,
+                "y": 250
               }
             ]
           },
@@ -705,7 +705,7 @@
             ],
             "id": "51ad2e81-3a7f-403c-8858-dc01fa06dfd4",
             "source": {
-              "x": 330,
+              "x": 350,
               "y": 130
             },
             "target": {
