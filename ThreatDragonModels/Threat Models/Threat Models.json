@@ -187,8 +187,8 @@
                 "text": "Online Banking\nWeb Application"
               },
               "body": {
-                "stroke": "red",
-                "strokeWidth": 2.5,
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
                 "strokeDasharray": null
               }
             },
@@ -285,7 +285,7 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": true,
+              "hasOpenThreats": false,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": true,
@@ -293,12 +293,12 @@
               "threats": [
                 {
                   "id": "ed445c24-fda9-4180-a86e-8afad5b4d0a4",
-                  "title": "SQL Injection Authentication Bypass on /login",
-                  "status": "Open",
-                  "severity": "High",
-                  "type": "Spoofing",
-                  "description": "An attacker sends malicious SQL input in the HTTP POST /login request to manipulate the database query in the Flask Web Application (due to improper sanitization or parameterization), bypassing authentication and gaining unauthorized account access.",
-                  "mitigation": "Use parameterized queries (? placeholders) or an ORM (like SQLAlchemy) for all SQLite queries in Flask instead of string concatenation, and verify password hashes in Python.",
+                  "title": "SQL Injection via Login and Transaction Search Inputs",
+                  "status": "Mitigated",
+                  "severity": "Critical",
+                  "type": "Tampering",
+                  "description": "An attacker sends malicious SQL input in the HTTP POST /login and HTTP GET /transactions?q= requests to manipulate the database query (due to improper sanitization or parameterization), bypassing authentication on /login or pulling the full database in /transactions.",
+                  "mitigation": "- Parameterized Queries: Replace string concatenation/f-strings with parameterized SQLite placeholders (?) so user input is always treated strictly as data, never as executable SQL.\n- Input Validation: Enforce strict allowlists, character limits, and format checks on the username, password, and transaction search fields before passing them to the database layer.\n- Generic Error Messages & Logging: Return generic errors (e.g., \"Invalid credentials\" or \"Search failed\") to the user while writing the full technical SQL error only to internal security event logs.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 15,
@@ -307,7 +307,7 @@
               ],
               "threatFrequency": {
                 "spoofing": 2,
-                "tampering": 8,
+                "tampering": 9,
                 "repudiation": 0,
                 "informationDisclosure": 0,
                 "denialOfService": 0,
@@ -526,58 +526,6 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "User Record /\nTransaction Data",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "User Record /\nTransaction Data"
-            ],
-            "id": "b2163394-0d96-4d07-8a94-018a670560c4",
-            "source": {
-              "cell": "683969aa-51eb-4567-b0f2-346b7c521b92",
-              "port": "c22e8d16-2c49-4af0-9827-8b38417e47ec"
-            },
-            "target": {
-              "cell": "daa9466b-9685-4c4a-91de-f014a0cdc49f",
-              "port": "b17fd8dd-9fa9-4b68-a326-53bc5245d03a"
-            },
-            "vertices": [
-              {
-                "x": 920,
-                "y": 210
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
                   "name": "block"
                 },
                 "strokeDasharray": null
@@ -617,6 +565,77 @@
               "port": "604abf34-4b8f-4929-b683-d2da075c7a28"
             },
             "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "User Record /\nTransaction Data",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [
+                {
+                  "id": "209ab058-d4c3-4c89-a621-5b8994dc0f28",
+                  "title": "Sensitive Data and Schema Exposure ",
+                  "status": "Mitigated",
+                  "severity": "Medium",
+                  "type": "Information disclosure",
+                  "description": "When a malformed query or SQL injection attempt causes a database error in the Customer Database, raw SQLite exception details (such as table names, column names, query syntax, or file paths) are returned from the database back to the Online Banking Web Application and displayed directly in the Web Browser.",
+                  "mitigation": "- Generic Error Handling: Catch all database exceptions on the server and return only generic, non-technical messages to the user, preventing SQL syntax from leaking to the client.\n- Internal Security Logging: Write the full technical error message, timestamp, and affected endpoint strictly to a security log for debugging and attack detection.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 20,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 0
+              }
+            },
+            "labels": [
+              "User Record /\nTransaction Data"
+            ],
+            "id": "b2163394-0d96-4d07-8a94-018a670560c4",
+            "source": {
+              "cell": "683969aa-51eb-4567-b0f2-346b7c521b92",
+              "port": "c22e8d16-2c49-4af0-9827-8b38417e47ec"
+            },
+            "target": {
+              "cell": "daa9466b-9685-4c4a-91de-f014a0cdc49f",
+              "port": "b17fd8dd-9fa9-4b68-a326-53bc5245d03a"
+            },
+            "vertices": [
+              {
+                "x": 920,
+                "y": 210
+              }
+            ]
           },
           {
             "position": {
@@ -4852,6 +4871,6 @@
     ],
     "diagramTop": 5,
     "reviewer": "",
-    "threatTop": 19
+    "threatTop": 20
   }
 }
