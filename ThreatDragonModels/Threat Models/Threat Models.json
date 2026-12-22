@@ -2677,58 +2677,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "HTTPS POST /transfer",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "HTTPS POST /transfer"
-            ],
-            "id": "a39e3232-62a5-4a8c-9dcb-75833f19af4b",
-            "source": {
-              "cell": "361f38ba-5659-42a6-86a4-5d8be0a3bd43",
-              "port": "40ec3890-7599-47f8-b7dd-0bc6d8f35c12"
-            },
-            "target": {
-              "cell": "45345a79-fc29-42e5-81c0-07d50e50cc62",
-              "port": "1e7eb882-de31-456e-afad-5571ad135f1c"
-            },
-            "vertices": [
-              {
-                "x": 310,
-                "y": 320
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "Transfer Complete",
               "description": "",
               "outOfScope": false,
@@ -2959,6 +2907,58 @@
               {
                 "x": 640,
                 "y": 270
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Transfer Request",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Transfer Request"
+            ],
+            "id": "a39e3232-62a5-4a8c-9dcb-75833f19af4b",
+            "source": {
+              "cell": "361f38ba-5659-42a6-86a4-5d8be0a3bd43",
+              "port": "40ec3890-7599-47f8-b7dd-0bc6d8f35c12"
+            },
+            "target": {
+              "cell": "45345a79-fc29-42e5-81c0-07d50e50cc62",
+              "port": "1e7eb882-de31-456e-afad-5571ad135f1c"
+            },
+            "vertices": [
+              {
+                "x": 310,
+                "y": 320
               }
             ]
           },
