@@ -2342,12 +2342,12 @@
               "threats": [
                 {
                   "id": "034ce155-d9be-4c2c-8c5e-c83094154fc5",
-                  "title": "Cross-Site Request Forgery (CSRF) on State-Changing Endpoint",
+                  "title": "Cross-Site Request Forgery (CSRF) via Forged Fund Transfer Request",
                   "status": "Open",
                   "severity": "High",
                   "type": "Spoofing",
                   "description": "A logged-in User visits a malicious page controlled by an Attacker, which triggers a forged cross-origin request to the Flask Web Application. Because the browser automatically attaches the victim's session cookie and Flask lacks anti-CSRF validation, the application executes func transfer actions on the user's behalf.",
-                  "mitigation": "Implement anti-CSRF tokens on all state-changing endpoints (e.g., via Flask-WTF CSRFProtect), set session cookies with SameSite=Lax or SameSite=Strict, and require re-authentication for sensitive actions.",
+                  "mitigation": "- CSRF Token: Generate a unique, unpredictable CSRF token tied to the user's session and require it in every state-changing POST request (like /transfer), rejecting any request with a missing or invalid token.\n- SameSite Cookie Attribute: Set SameSite=Lax (or Strict) on session cookies so the browser does not automatically attach the session cookie to cross-site POST requests.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 17,
@@ -2355,7 +2355,7 @@
                 }
               ],
               "threatFrequency": {
-                "spoofing": 2,
+                "spoofing": 3,
                 "tampering": 0,
                 "repudiation": 0,
                 "informationDisclosure": 0,
