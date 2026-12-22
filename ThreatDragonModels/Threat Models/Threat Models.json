@@ -4216,8 +4216,8 @@
           },
           {
             "position": {
-              "x": 766,
-              "y": 180
+              "x": 716,
+              "y": 175
             },
             "size": {
               "width": 580,
@@ -4239,10 +4239,11 @@
               "isTrustBoundary": true,
               "hasOpenThreats": false,
               "crossingFlows": [
-                "5a243163-5674-4173-9afd-4e93c37dd0ef"
+                "d3447499-8129-4db7-8d6a-0aaa7e929b23",
+                "5a243163-5674-4173-9afd-4e93c37dd0ef",
+                "96321317-c3c6-4960-b3ec-b7cbde2b9064"
               ],
               "containedElements": [
-                "448ef0f7-954b-4305-b99f-afba8fce32a1",
                 "a0574d75-a3cd-4b95-8cab-853a44a347f2"
               ]
             }
@@ -4362,13 +4363,6 @@
               "hasOpenThreats": false,
               "providesAuthentication": false,
               "threats": []
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
             }
           },
           {
@@ -4752,24 +4746,14 @@
             "labels": [
               "SELECT * FROM transactions WHERE id = ?"
             ],
-            "id": "5a243163-5674-4173-9afd-4e93c37dd0ef",
+            "id": "d3447499-8129-4db7-8d6a-0aaa7e929b23",
             "source": {
-              "cell": "a750e2ea-e8a5-499e-9514-3f5618f12080",
-              "port": "92c7e129-5a8f-4afd-8d20-4a200ff29653"
+              "cell": "a0574d75-a3cd-4b95-8cab-853a44a347f2",
+              "port": "0c40ff69-0ea7-4628-82ea-a7cf1e56aa8c"
             },
             "target": {
-              "cell": "a0574d75-a3cd-4b95-8cab-853a44a347f2",
-              "port": "9ccb7f80-d413-404b-9a2b-ec4b4f1fc58d"
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
+              "cell": "448ef0f7-954b-4305-b99f-afba8fce32a1",
+              "port": "ad906086-84c1-4971-87e0-52efcd4ed5f6"
             },
             "vertices": []
           },
@@ -4793,7 +4777,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "SELECT * FROM transactions WHERE id = ?",
+              "name": "Receipt Request",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -4804,21 +4788,82 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "f4ef2bcd-182e-4993-8cbc-2e4e7712a1a2"
+              ]
             },
             "labels": [
-              "SELECT * FROM transactions WHERE id = ?"
+              "Receipt Request"
             ],
-            "id": "d3447499-8129-4db7-8d6a-0aaa7e929b23",
+            "id": "5a243163-5674-4173-9afd-4e93c37dd0ef",
             "source": {
-              "cell": "a0574d75-a3cd-4b95-8cab-853a44a347f2",
-              "port": "0c40ff69-0ea7-4628-82ea-a7cf1e56aa8c"
+              "cell": "a750e2ea-e8a5-499e-9514-3f5618f12080",
+              "port": "92c7e129-5a8f-4afd-8d20-4a200ff29653"
             },
             "target": {
-              "cell": "448ef0f7-954b-4305-b99f-afba8fce32a1",
-              "port": "ad906086-84c1-4971-87e0-52efcd4ed5f6"
+              "cell": "a0574d75-a3cd-4b95-8cab-853a44a347f2",
+              "port": "9ccb7f80-d413-404b-9a2b-ec4b4f1fc58d"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": 630,
+                "y": 300
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Receipt Response",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": [
+                "f4ef2bcd-182e-4993-8cbc-2e4e7712a1a2"
+              ]
+            },
+            "labels": [
+              "Receipt Response"
+            ],
+            "id": "96321317-c3c6-4960-b3ec-b7cbde2b9064",
+            "source": {
+              "cell": "a0574d75-a3cd-4b95-8cab-853a44a347f2",
+              "port": "9ccb7f80-d413-404b-9a2b-ec4b4f1fc58d"
+            },
+            "target": {
+              "cell": "a750e2ea-e8a5-499e-9514-3f5618f12080",
+              "port": "92c7e129-5a8f-4afd-8d20-4a200ff29653"
+            },
+            "vertices": [
+              {
+                "x": 620,
+                "y": 265
+              }
+            ]
           },
           {
             "position": {
@@ -4994,7 +5039,7 @@
           },
           {
             "position": {
-              "x": 790,
+              "x": 730,
               "y": 225
             },
             "size": {
