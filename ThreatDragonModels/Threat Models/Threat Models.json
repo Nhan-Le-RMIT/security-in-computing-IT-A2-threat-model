@@ -1350,12 +1350,12 @@
               "threats": [
                 {
                   "id": "d5ce9537-6504-431b-9ad3-064641acd8a1",
-                  "title": "Stored XSS in transfer note",
+                  "title": "Stored Cross-Site Scripting (XSS) via Unescaped Transaction Notes",
                   "status": "Open",
                   "severity": "High",
-                  "type": "Spoofing",
+                  "type": "Tampering",
                   "description": "An attacker crafts a malicious URL containing JavaScript payloads in the HTTP GET /transfer query parameters. Because the Flask Web Application reflects unescaped input into the Search result response, the script executes in the victim's browser to steal session tokens or perform unauthorized actions.",
-                  "mitigation": "Ensure Jinja2 auto-escaping is enabled in Flask templates (avoid |safe or Markup() on untrusted input), sanitize any rich text, set HttpOnly on session cookies, and enforce a strict Content Security Policy (CSP) header.",
+                  "mitigation": "- Output Escaping: Rely on Jinja2 auto-escaping so special HTML characters (<, >, \", ') are encoded as safe HTML entities instead of executable tags.\n- HttpOnly Session Cookie: Set the HttpOnly flag on session cookies so client-side JavaScript cannot access them via document.cookie.\n- Content-Security-Policy (CSP) Header: Send a strict CSP header (e.g., default-src 'none'; style-src 'self'; img-src 'self') to block inline scripts and untrusted external script sources if escaping ever fails.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 16,
@@ -1364,7 +1364,7 @@
               ],
               "threatFrequency": {
                 "spoofing": 1,
-                "tampering": 0,
+                "tampering": 1,
                 "repudiation": 0,
                 "informationDisclosure": 0,
                 "denialOfService": 0,
@@ -1562,58 +1562,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "HTTP GET /transfer",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": true,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "HTTP GET /transfer"
-            ],
-            "id": "569bba31-38ca-4ae0-b6e7-0fd71b63242f",
-            "source": {
-              "cell": "ec0f97cf-307b-40e9-b750-49baa0f3ed93",
-              "port": "ac210a0a-9560-4d25-ae74-dfed502e8713"
-            },
-            "target": {
-              "cell": "2bf26ac8-486c-4dda-bd55-ea41a18f1a8e",
-              "port": "42dc2734-84ba-4f37-9839-4aa2f8a61f05"
-            },
-            "vertices": [
-              {
-                "x": 310,
-                "y": 290
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "Transaction result",
               "description": "",
               "outOfScope": false,
@@ -1666,7 +1614,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Parametersized transaction query",
+              "name": "Parameterized transaction query",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1682,7 +1630,7 @@
               ]
             },
             "labels": [
-              "Parametersized transaction query"
+              "Parameterized transaction query"
             ],
             "id": "508d0592-159a-4f3a-abf4-e5bfe3299ee5",
             "source": {
@@ -1715,7 +1663,59 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "INSERT / UPDATE SQL Query",
+              "name": "Transfer request",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Transfer request"
+            ],
+            "id": "569bba31-38ca-4ae0-b6e7-0fd71b63242f",
+            "source": {
+              "cell": "ec0f97cf-307b-40e9-b750-49baa0f3ed93",
+              "port": "ac210a0a-9560-4d25-ae74-dfed502e8713"
+            },
+            "target": {
+              "cell": "2bf26ac8-486c-4dda-bd55-ea41a18f1a8e",
+              "port": "42dc2734-84ba-4f37-9839-4aa2f8a61f05"
+            },
+            "vertices": [
+              {
+                "x": 310,
+                "y": 290
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "INSERT SQL Query",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1729,7 +1729,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "INSERT / UPDATE SQL Query"
+              "INSERT SQL Query"
             ],
             "id": "a67eb7aa-0752-452e-96f4-f70c15de6556",
             "source": {
@@ -1740,7 +1740,64 @@
               "cell": "c265ff69-1e84-4909-acc6-37f922ef3ed7",
               "port": "558fcc30-2461-4af6-b9fa-b91dc04b6258"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": 1010,
+                "y": 250
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Transfer result",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Transfer result"
+            ],
+            "id": "d0bcbb62-4b2c-41ab-99f4-e44cdf131f52",
+            "source": {
+              "cell": "c265ff69-1e84-4909-acc6-37f922ef3ed7",
+              "port": "558fcc30-2461-4af6-b9fa-b91dc04b6258"
+            },
+            "target": {
+              "cell": "3102c17a-668e-49d5-9029-ddc86b8e3aac",
+              "port": "1abb7771-6ca1-4627-af5d-5a2c36857a20"
+            },
+            "vertices": [
+              {
+                "x": 1010,
+                "y": 200
+              }
+            ]
           },
           {
             "position": {
@@ -1756,8 +1813,8 @@
                 "text": "Web Browser"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -1854,12 +1911,34 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "1e5500c8-8ae3-4caa-945f-59c97a2509e9",
+                  "title": "Session Cookie Theft via Client-Side Script Execution",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Information disclosure",
+                  "description": "If an XSS payload is executed inside the victim's Web Browser, malicious JavaScript can read document.cookie and exfiltrate the session identifier to an attacker-controlled server.",
+                  "mitigation": "- HttpOnly Flag: Enforce HttpOnly on all session cookies so they are inaccessible to JavaScript.\n- SameSite & Secure Flags: Add SameSite=Lax/Strict and Secure attributes (over HTTPS) to harden cookie handling.\n- Strict CSP: Restrict outbound connections and script execution in the browser using Content-Security-Policy",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 21,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -1883,6 +1962,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 12,
             "ports": {
               "groups": {
                 "top": {
@@ -1966,7 +2046,6 @@
               ]
             },
             "id": "3102c17a-668e-49d5-9029-ddc86b8e3aac",
-            "zIndex": 12,
             "data": {
               "type": "tm.Process",
               "name": "Internal API",
@@ -4872,6 +4951,6 @@
     ],
     "diagramTop": 5,
     "reviewer": "",
-    "threatTop": 20
+    "threatTop": 21
   }
 }
