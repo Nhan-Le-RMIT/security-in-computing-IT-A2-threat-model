@@ -3006,7 +3006,7 @@
                   "severity": "Medium",
                   "type": "Tampering",
                   "description": "An external attacker lures an authenticated banking user to a third-party webpage that silently submits a hidden HTML form targeting Vaultline's transfer endpoint, abusing the browser's default behavior of attaching stored session cookies to cross-origin requests.",
-                  "mitigation": "- SameSite=Strict / Lax Cookies: Prevents the browser from sending authentication cookies on cross-site form submissions.\n- CSRF Token Verification: Ensures the server rejects forged requests even if the browser initiates them.",
+                  "mitigation": "- SameSite=Strict / Lax Cookies: Prevents the browser from sending authentication cookies on cross-site form submissions.\n- CSRF Token Verification: Ensures the server rejects forged requests.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 22,
@@ -3015,7 +3015,7 @@
               ],
               "trustBoundaryIds": [],
               "threatFrequency": {
-                "tampering": 1,
+                "tampering": 2,
                 "informationDisclosure": 0,
                 "denialOfService": 0
               }
