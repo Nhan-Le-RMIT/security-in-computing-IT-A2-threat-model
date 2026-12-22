@@ -2625,58 +2625,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Malicious HTML Page / Link (Auto-submit Form)",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Malicious HTML Page / Link (Auto-submit Form)"
-            ],
-            "id": "0884f02c-d569-427a-901e-b8265cbc92b2",
-            "source": {
-              "cell": "85712e98-7b1a-4370-8793-dfe7ce7fa305",
-              "port": "80f697da-5357-4d17-be46-a2fbb0d9c27f"
-            },
-            "target": {
-              "cell": "361f38ba-5659-42a6-86a4-5d8be0a3bd43",
-              "port": "04270361-ab4b-43d7-9bfc-96324a61cf4d"
-            },
-            "vertices": [
-              {
-                "x": 116,
-                "y": 400
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "Transfer Complete",
               "description": "",
               "outOfScope": false,
@@ -3016,6 +2964,78 @@
               {
                 "x": 930,
                 "y": 250
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Malicious HTML Page / Link (Auto-submit Form)",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [
+                {
+                  "id": "1eb9f807-78a8-434a-89e5-6c5a7af4d233",
+                  "title": "Unauthorized Cross-Origin Request Initiation via Victim's Browser",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Tampering",
+                  "description": "An external attacker lures an authenticated banking user to a third-party webpage that silently submits a hidden HTML form targeting Vaultline's transfer endpoint, abusing the browser's default behavior of attaching stored session cookies to cross-origin requests.",
+                  "mitigation": "- SameSite=Strict / Lax Cookies: Prevents the browser from sending authentication cookies on cross-site form submissions.\n- CSRF Token Verification: Ensures the server rejects forged requests even if the browser initiates them.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 22,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 0,
+                "denialOfService": 0
+              }
+            },
+            "labels": [
+              "Malicious HTML Page / Link (Auto-submit Form)"
+            ],
+            "id": "0884f02c-d569-427a-901e-b8265cbc92b2",
+            "source": {
+              "cell": "85712e98-7b1a-4370-8793-dfe7ce7fa305",
+              "port": "80f697da-5357-4d17-be46-a2fbb0d9c27f"
+            },
+            "target": {
+              "cell": "361f38ba-5659-42a6-86a4-5d8be0a3bd43",
+              "port": "04270361-ab4b-43d7-9bfc-96324a61cf4d"
+            },
+            "vertices": [
+              {
+                "x": 116,
+                "y": 400
               }
             ]
           },
@@ -5068,6 +5088,6 @@
     ],
     "diagramTop": 5,
     "reviewer": "",
-    "threatTop": 21
+    "threatTop": 22
   }
 }
