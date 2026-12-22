@@ -4230,8 +4230,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "f4ef2bcd-182e-4993-8cbc-2e4e7712a1a2",
             "zIndex": -1,
+            "id": "f4ef2bcd-182e-4993-8cbc-2e4e7712a1a2",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "Trust Boundary",
@@ -4258,7 +4258,7 @@
             },
             "attrs": {
               "text": {
-                "text": "Banking Customer /\nAttacker"
+                "text": "Banking Customer"
               },
               "body": {
                 "stroke": "#333333",
@@ -4354,7 +4354,7 @@
             "id": "3f329c8f-2397-427d-b103-08bf2eec890e",
             "data": {
               "type": "tm.Actor",
-              "name": "Banking Customer /\nAttacker",
+              "name": "Banking Customer",
               "description": "",
               "isTrustBoundary": false,
               "outOfScope": false,
@@ -4362,6 +4362,13 @@
               "hasOpenThreats": false,
               "providesAuthentication": false,
               "threats": []
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
@@ -4754,7 +4761,6 @@
               "cell": "a0574d75-a3cd-4b95-8cab-853a44a347f2",
               "port": "9ccb7f80-d413-404b-9a2b-ec4b4f1fc58d"
             },
-            "vertices": [],
             "tools": {
               "items": [
                 "boundary",
@@ -4764,7 +4770,8 @@
                 "target-arrowhead"
               ],
               "name": null
-            }
+            },
+            "vertices": []
           },
           {
             "shape": "flow",
@@ -5006,6 +5013,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 14,
             "ports": {
               "groups": {
                 "top": {
@@ -5089,7 +5097,6 @@
               ]
             },
             "id": "a0574d75-a3cd-4b95-8cab-853a44a347f2",
-            "zIndex": 14,
             "data": {
               "type": "tm.Process",
               "name": "Internal API",
