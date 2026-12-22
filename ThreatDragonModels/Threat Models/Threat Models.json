@@ -2754,7 +2754,12 @@
               "cell": "3bc6085f-2bc8-4815-863b-4d0be243e02d",
               "port": "396c0273-d8f6-46e7-94da-8bbf138d6168"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": 920,
+                "y": 290
+              }
+            ]
           },
           {
             "shape": "flow",
@@ -2959,6 +2964,58 @@
               {
                 "x": 310,
                 "y": 320
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Transfer Result",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Transfer Result"
+            ],
+            "id": "c4a655f4-2dc3-4a89-bbf4-5c6675dd0e32",
+            "source": {
+              "cell": "3bc6085f-2bc8-4815-863b-4d0be243e02d",
+              "port": "396c0273-d8f6-46e7-94da-8bbf138d6168"
+            },
+            "target": {
+              "cell": "d9b1ae4c-ebac-46ab-9c4e-6fb6514be3fc",
+              "port": "88a86b7b-cf85-414a-b7d9-dd98dc929862"
+            },
+            "vertices": [
+              {
+                "x": 930,
+                "y": 250
               }
             ]
           },
